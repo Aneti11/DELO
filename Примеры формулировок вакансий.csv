@@ -1,0 +1,1463 @@
+Источник / сайт,Название задачи / позиция,Формулировка задания (копипаст),Что проверяется / оценивается,Формат результата,Особые требования / комментарии
+Upwork,QA Role for Remote Research Sessions,"Создать Zencastr звонок и пригласить участников исследования. Проверить, что все участники соблюдают инструкции (из предоставленного документа), вести чат для предупреждений о небольших нарушениях, прерывать звонок при серьёзных нарушениях.","Проверка соответствия участников инструкциям, соблюдение правил сессии","Запись сессии, заметки о нарушениях","Entry level, >30 hrs/week, 1-3 месяца, инструмент: Zencastr"
+Upwork,Tester for SaaS Product,"Базовое тестирование функциональности и дизайна веб и мобильной платформ SaaS, 2–3 часа в день на 3–5 дней. Предоставление обратной связи по софту.","Функциональное тестирование веб и мобильной платформы, проверка дизайна, обратная связь","Отчёты о тестах, заметки","Fixed-price $50, Entry level, удаленно, 2–3 часа/день, Software QA, Software Testing, базовый опыт тестирования"
+Upwork,Mexico-based Mobile Tester Needed – KYC Flow Testing,"Тестирование мобильного KYC-потока: регистрация, загрузка ID, селфи, видео для проверки личности. Скриншоты каждого шага и запись экрана. Отправка обратной связи по успешности процесса, ошибкам, задержкам, UX.","Проверка работоспособности KYC-флоу, UX, ошибки или задержки","Скриншоты шагов, запись экрана, обратная связь","Entry level, <30 hrs/week, <1 месяц, удаленно, физическое присутствие в Мексике, смартфон с камерой, валидное мексиканское ID, базовый английский"
+Upwork,VA Needed To Build Lead List Of U.S. Childcare Centers (Web Research + Data Entry),"I’m looking for a detail‑oriented Virtual Assistant to help build a prospect list of licensed childcare centers across the United States. You will research and collect data from state licensing websites and childcare directories, then organize everything into a clean Google Sheet.","Точность и полнота данных, внимательность, правильное заполнение всех полей","Google Sheet с заполненными и проверенными данными, без дублей","Опыт работы с Google Sheets, внимательность, скорость и аккуратность, базовый английский"
+Upwork,Website Application testing,"QA Testers Needed: Session Scheduling App (Google Calendar) We need 5-8 testers to validate a session coordination platform that eliminates scheduling back-and-forth for groups. WHAT YOU WILL TEST: A web app where one person proposes a meeting time, the system checks everyone's Google Calendars, generates available options, and manages confirmations until everyone agrees. REQUIREMENTS: Gmail account with Google Calendar; Willing to connect your calendar temporarily for testing; Available to coordinate tests with other hired testers; Desktop Chrome browser; Different timezone than other testers (preferred, not required). TIME COMMITMENT: 4-6 hours over 2-3 days. PAY: (Your rate here). YOUR DELIVERABLES: For each test, report using this format: TEST ID: (e.g., T3-A), RESULT: PASS or FAIL, WHAT YOU DID: (Step-by-step what you clicked or entered), WHAT YOU EXPECTED: (What should have happened), WHAT ACTUALLY HAPPENED: (What went wrong), SCREENSHOT: (Attach image), YOUR TIMEZONE: (e.g., PST, EST, GMT), TIMESTAMP: (When you performed the test), BROWSER CONSOLE ERRORS: (Right-click, Inspect, Console tab, copy any red errors). TEST CHECKLIST: T1: CALENDAR CONNECTION, T2: CONFLICT DETECTION, T3: FIRST CONFIRM LOCKS TIME, T4: LOCKED TIME EMAIL, T5: RESCHEDULE LOOP, T6: CALENDAR EVENT CREATED, T7: CONSOLIDATED DIGEST EMAILS, T8: PREFERENCES, T9: DECLINE FLOW, T10: LARGE GROUP (6 or more participants), T11: REMINDER EMAILS. RED FLAGS TO WATCH FOR: More than 3 time options shown, Wrong timezone in email or calendar event, Duplicate calendar events after reschedule, Old time shown after someone already rescheduled, Multiple separate emails instead of one consolidated digest, Calendar event created before everyone confirmed, Preference exception denied but 7 PM still offered, Privacy leak showing which specific person has a conflict. HOW TO REPORT BROWSER CONSOLE ERRORS: Right-click anywhere on page, Click Inspect, Click Console tab, Copy any red error messages, Include in your bug report. QUESTIONS? Message before applying.",Функциональность веб-приложения; корректность работы календаря; обработка событий и уведомлений; выявление багов,"Отчет по каждому тесту: PASS/FAIL, шаги, что ожидалось, что произошло, скриншоты, ошибки в консоли",Нужно временно подключить свой Google Calendar; тесты координируются с другими участниками; использовать Chrome
+Upwork,Get valid Email (Lead gen),We are seeking a skilled freelancer to extract PIC (Person In Charge) details and valid email addresses from a list of 1000 companies. The ideal candidate should have experience in data extraction and be able to handle a list of companies efficiently. Attention to detail and organizational skills are essential for this task. Deliverables: Extract PIC details from company list (Logistic / Purchasing / Supply Chain PICs). Retrieve email addresses for each company. Organize data in a structured format.,"Корректность извлечённых контактных данных, полнота, правильное оформление",Структурированная таблица / Google Sheet с PIC и email,"Fixed-price $25, Entry-level, One-time project, Attention to detail обязательна"
+Upwork,Virtual Assistant for Data Management and Form Submissions,"I'm seeking an experienced Virtual Assistant or Data Entry Specialist to assist with an administrative project involving the preparation and submission for a promotional event. This is a one-time task that will occur during a specific 24-hour window (typically a weekend in EST timezone—I'll share exact details upon selection). All activities must adhere strictly to the event's guidelines, Upwork's terms of service, and all relevant rules and regulations. We prioritize ethical practices, transparency, and integrity in every step. Key Responsibilities: Assist in compiling and organizing data sets. Manually prepare and submit using the provided data. Track progress and details in a shared spreadsheet, including timestamps and any relevant notes.","Полнота и корректность внесённых данных, соблюдение инструкций, аккуратность ведения таблицы","Структурированная таблица / Google Sheet с данными, отметками времени и заметками","Fixed-price $600, Entry-level, One-time project, строгое соблюдение инструкций, ручная работа, внимание к деталям, бонус за успешный результат $300"
+Upwork,Online Form for Sales Data Upload,"Seeking a freelancer to create an online form for uploading sales results and syncing them to a Google Sheet. The form should be user-friendly and efficient, allowing for seamless data entry and integration with Google Sheets. Ideal candidates will have experience with Google Forms and Google Sheets, and be able to deliver a functional solution promptly. Deliverables: Create an online form for sales data entry, Integrate form with Google Sheets for data syncing, Ensure form is user-friendly and efficient","Корректность работы формы, синхронизация с Google Sheets, удобство использования, эффективность ввода данных","Форма для ввода данных, интегрированная с Google Sheets","Less than 30 hrs/week, One-time project, Intermediate, опыт с Google Forms и Google Sheets"
+Upwork,Excel and Google Sheets Expert Needed,"I am looking for an expert proficient in both Excel and Google Sheets to assist with various tasks. 1st Task: Scrubbing through the list of websites and segregating them based on the website category. If this goes well, I will provide another work that would require more proficiency in Google Sheets including formulas, conditional logics etc.","Корректность и аккуратность сортировки сайтов по категориям, использование формул и логики в Excel/Sheets (при последующих заданиях)",Отсортированный список сайтов в Excel/Google Sheets,"Entry level, ongoing project, опыт работы с Excel и Google Sheets"
+Upwork,Data Entry for Google Sheet,Seeking a detail-oriented individual to enter and organize data in a Google sheet. This ongoing part-time role requires less than 1 hour of work daily. Ideal candidates should have strong data entry skills and be comfortable with Google Sheets.,"Точность и аккуратность ввода данных, правильная организация данных в Google Sheet",Введённые и структурированные данные в Google Sheet,"Оngoing, part-time, опыт работы с Google Sheets, менее 1 часа в день"
+Upwork,Simple Data Entry,"Looking for a data entry person to help organize publicly available video metadata into a Google Spreadsheet. The google spreadsheet has three columns: title, description, and tags. The task involves reviewing each video and accurately entering the relevant, publicly visible information into the spreadsheet. This information is being collected only to keep records, organize content and improve the SEO. It is not intended to be republished, redistributed, resold or used in a way that could violate another platform’s rules. It is only for private use, such as analysis, planning and content management. The job needs to be done with accuracy and without any mistakes.","Точность и аккуратность ввода данных, правильная организация информации по колонкам (title, description, tags)",Введённые данные в Google Sheet,"Одноразовое задание, бюджет $10, требуется безошибочная работа"
+Upwork,Data Entry and Spreadsheet Organization,"We are seeking a detail-oriented individual to assist with data entry tasks and organizing spreadsheets using Microsoft Excel. The ideal candidate will have experience with Microsoft Excel and Word, and be able to work independently. The role involves handling large datasets efficiently and requires strong data filtering skills, particularly with customer information, ensuring data encryption for security using AES encryption, and performing trend analysis with time series analysis focused on Electronic Health Records.","Точность ввода данных, организация таблиц, фильтрация данных, базовые аналитические проверки",Введённые данные в Microsoft Excel,"Одноразовое задание, бюджет $30, требуется аккуратная работа и соблюдение безопасности данных"
+Upwork,"Research 100–200 High-Volume Meal Prep, School Lunch & Restaurant Leads","Job Description We are a disposable restaurant supplies distributor looking for a detail-oriented researcher to build a qualified lead list of 100–200 high-volume food businesses. This is a quality-first project. Leads that do not meet the criteria will not be accepted. Target Businesses • Meal prep companies (subscription or bulk order focused) • Lunch & school meal delivery companies (schools, daycare & after-school meal providers) • High-traffic restaurants with strong take-out & delivery volume Geographic Scope (Strict – Read Carefully) South Bay & Peninsula: San Jose, Santa Clara, Sunnyvale, Milpitas, Campbell, Cupertino, Mountain View, Palo Alto, Redwood City, San Mateo, Burlingame. Select East Bay Cities ONLY: Hayward, Fremont, Pleasanton, Livermore, Danville, Walnut Creek. Do NOT Include: San Francisco, Daly City, South San Francisco, Oakland, Berkeley, Alameda, Any other East Bay cities not listed above. Lead Qualification Requirements: Google rating: 4.2+, 100+ Google or Yelp reviews, active on Uber Eats / DoorDash / Grubhub, meal-prep or school lunch–focused business model, subscription or recurring delivery service, active business with recent activity. Data Required (Google Sheets or Excel): Business name, Business type, City, Zip code, Address, Phone number, Website, Google rating, Google review count, Yelp rating, Delivery platforms used, Short note explaining why this is a high-volume lead. Manual research only, accuracy and verification required. Bonus if you flag top 20–30 priority leads.","Качество лидов: соответствие географии, рейтингам, активности бизнеса, объему; точность и полнота данных",Google Sheets или Excel,Строгие требования к географии и качеству лидов; ручной поиск; проверка активности бизнеса; бонус за топ-листы
+Upwork,Data Extraction and LinkedIn Lookup,"I need someone to visit a website listing financial professionals, extract information for non-brokers (first and last names, firm name, years experience) and import it into an Excel sheet. Additionally, they should look up these names on LinkedIn and copy the URL for each person into the Excel sheet.",Полнота и точность данных; корректность Excel; правильность ссылок LinkedIn,Excel,Менее 30 часов в неделю; задача разовая; entry level; внимание к деталям
+Upwork,Copy-pasting data from website into Google Sheet: Trade Fair & Exhibition Research,"Task: Trade Fair & Exhibition Research. Please create a structured list of relevant trade fairs and exhibitions from the following locations/Websites: – Frankfurt (Germany) https://www.messefrankfurt.com/frankfurt/de/veranstaltungssuche.html?country=DEU&format=Messen%20und%20Ausstellungen&year=2026. – Zurich / Northern Switzerland (Switzerland): https://www.messen.de/de/752/in/schweiz/kanton-zuerich/zuerich/uebersicht?offset=25. . Time frame: from 16.february 2026 until end of Dezember 2026. Create a Google sheet with columns: Start-Date, End-Date, Days, Amount of days, City, Country, Name of the trade fair, Slogan, Link to the Exhibitor Directory. Make sure links are working and for 2026 dates.",Полнота и точность данных; корректность ссылок; соответствие 2026 году; аккуратность Excel/Google Sheet,Google Sheet или Excel,Entry level; работа разовая; требуется внимательность и базовые навыки Excel; желательно знание немецкого языка
+Upwork,Research / Finding Email Contacts,Looking for someone to build a list of CMO's and higher level marketing contacts at an extensive list of brands.,"Сбор и точность контактных данных (CMO и выше), внимание к деталям",Список контактов (Excel / Google Sheets),"Remote, Entry-Intermediate, менее 30 часов/неделя, проект на 1 месяц, часовая ставка $5–$10"
+Upwork,"List Building Contact, Apollo.io & LinkedIn Sales Navigator","Hi We are seeking a reliable and detail-focused Contact List Building Specialist with hands-on experience in Apollo.io and LinkedIn Sales Navigator. Responsibilities: • Use LinkedIn Sales Navigator to find and filter targeted prospects based on criteria such as industry, job title, and company size • Collect verified contact information (name, job title, company, email, LinkedIn URL) using Apollo.io • Maintain clean, accurate, and duplicate-free data in the required format","Сбор и точность контактных данных, работа с LinkedIn Sales Navigator и Apollo.io, внимание к деталям",Список контактов (Excel / Google Sheets),"Remote, Entry-level, проект на 1 раз, возможен переход на постоянную работу, ставка $5 фиксированная"
+Upwork,Researcher for Contact Information,"Seeking a researcher to gather contact details for decision-makers at 30 software consulting firms. - I'll provide a spreadsheet with company names, websites, and locations - I'll provide a brief explaining exactly who to look for (VP Professional Services, Director of Consulting, etc.) Deliverables: - Contact name - Title - LinkedIn profile URL - Email address (verified preferred) - Company phone (backup if no email) - Verify accuracy of contact details","Сбор контактных данных, проверка точности информации, идентификация нужных должностей",Список контактов (Excel / Google Sheets),"Remote, Intermediate, фиксированная ставка $100, проект на 1 раз, предоставляется список компаний и инструкция"
+Upwork,Lead Generation Specialist for Email List,"Seeking a skilled lead generation specialist to compile a list of 1000 verified email addresses from a specific industry. The ideal candidate will have experience in email marketing and data entry, ensuring accuracy and relevance of the contacts. This is a one-time project with a small scale and part-time engagement. Deliverables: Compile a list of 1000 verified email addresses; Ensure accuracy and relevance of contacts; Utilize email marketing skills for lead generation","Сбор проверенных email-адресов, точность и релевантность контактов",Список email-адресов,Менее 30 часов в неделю; задача разовая; entry level; внимание к деталям
+Upwork,B2B Lead Gen: Find Facilities & Maintenance Contacts for Industrial Companies (Bay Area),"I have a list of 50 specific industrial companies in the SF Bay Area, California (Manufacturing, Pharma, Chemical, Municipal). I need you to find the decision-makers responsible for Building Maintenance and Equipment Repair. Who I need you to find (Priority Order): Plant Manager, Director of Facilities, Maintenance Manager, Chief Engineer, EHS (Environmental Health & Safety) Manager. Requirements: Minimum 2 Contacts Per Company; Direct Contact Info (emails and mobile numbers); Location Match (must be for listed city). Output Format: Excel/Google Sheets with columns: [Company] [First Name] [Last Name] [Job Title] [Email] [Direct Phone] [LinkedIn Profile URL].","Точность и полнота контактных данных, соответствие географии, релевантность должностей",Excel/Google Sheets,"Remote, Intermediate, фиксированная ставка $50, проект на 1 раз, минимум 2 контакта на компанию, прямые email и телефон, строго по указанной локации"
+Upwork,Market Research Assistant (Direct Response Copy Support) — Health & Wellness,"We’re hiring a Market Research Assistant to support our lead copywriter by producing high-signal research before new product copy is written. This role is equal parts marketing detective + scientific researcher + organized synthesizer. You will not be writing final copy. You will create the inputs that make writing fast: competitor breakdowns, avatar pain hierarchy, hook libraries, objections, offers, and credible study summaries for ingredients. For each new product/topic, you’ll produce a Research Pack that includes: 1) Market research and competitor funnel swipe: competitor product sales pages (VSLs, long-form text pages, ecom pages), offer breakdowns (price, bundles, guarantees, bonuses, checkout flow), key messages (mechanisms, big promises, symptom focus, proof types), VSL transcription (or cleaned auto-transcription) with timestamps + highlights. 2) Competitor ad research and transcription: Meta competitor ads captured into a spreadsheet (hook, angle, claim type, format, CTA, landing page, notes) using Meta Ad Library workflow Facebook+1, YouTube/Google ads competitor research via Google Ads Transparency Center when applicable, ads transcribed (cleaned) and tagged by hook type + mechanism. 3) Avatar research (pain stack + buying intent): Identify the #1 most painful symptom and #2/#3 + secondary symptoms; common triggers, frustrations, “I’ve tried everything” moments; objections and skepticism themes. 4) Customer research ops (when available): Draft and set up customer surveys; coordinate customer interviews (scheduling + basic scripting + notes). 5) Scientific research for marketing proof points: for each ingredient, find credible studies and summarize (title + link, credibility, full abstract, specific results, notes on visuals, simple explanation).","Навыки веб-исследований, оценка источников, синтез информации, организация данных, понимание direct response маркетинга","Research Pack: конкурентный анализ, транскрипты, таблицы с рекламными данными, аватарные исследования, научные резюме","Умение работать с Google Docs/Sheets, базовые инструменты транскрипции, Meta Ad Library, Google Ads Transparency Center; желательно понимание науки/питания, опыт в DTC health marketing"
+Upwork,Survey Creation and Data Collection Specialist,"We are seeking a skilled professional to design and administer surveys for market research purposes. Your role will involve crafting insightful questions, distributing them to a targeted audience, and compiling the results for analysis. A strong understanding of survey methodologies and data interpretation is crucial. If you are detail-oriented and have experience in survey design, we would love to work with you to gather valuable insights for our project.","Навыки проектирования опросов, формулировка вопросов, распределение опросов, сбор и интерпретация данных","Дизайн опросов, готовые анкеты, собранные и обработанные данные","Удалённая работа, почасовая оплата $5–$85, Entry-level, проект на 3–6 месяцев; важна внимательность к деталям и понимание методологии опросов"
+Upwork,Okendo Reviews & Surveys Specialist,"We already use Okendo for product reviews and surveys, but right now the output is under-leveraged. The goal of this role is to turn reviews and survey responses into meaningful customer insights that actually inform decisions across CX, Product, Marketing, and Leadership. This is not a basic setup role. We need someone who understands why questions are asked, how data should be structured, and how insights should be packaged for the business. You’ll be responsible for reviewing current Okendo setup, redesigning review questions and survey flows, advising on best-practice survey structures, improving tagging/segmentation, defining clear insights frameworks, shaping exec-ready outputs, and recommending how Okendo data should feed into CX, Product, and Marketing decisions.","Навыки анализа отзывов и опросов, структурирование данных, формирование инсайтов, понимание CX и VOC","Отчёты, дашборды, insight packs, рекомендации по улучшению опросов и работы с данными","Удалённая работа, фиксированная оплата $150, Intermediate; желательно понимание eCommerce и подписных сервисов, опыт с Okendo; гибкий график"
+Upwork,Customer Research & Survey Specialist for B2C Education/Coaching Business (Pre-Acquisition),"Title: Customer Research & Survey Specialist for B2C Education/Coaching Business (Pre-Acquisition). Job Description: I’m in the process of buying a business (I don’t own or work there yet) and I want to run a focused customer survey to better understand: Why customers bought; How they perceive the brand; How much their decision is tied to the founder vs. the brand, offer, or results. The goal is a short, high-signal survey (5–10 questions), including rating-scale and open-ended questions. Responsibilities: translate hypotheses into survey questions; design survey; advise on survey structure & best practices; set up and manage survey end-to-end; recommend distribution; analyze results and summarize insights. Deliverables: survey draft; explanation of structure; survey management; concise insight summary with charts/tables.","Навыки проектирования опросов, формулировка вопросов, управление опросом, анализ данных, выявление паттернов и инсайтов","Google Forms/Typeform survey, insight summary, charts/tables, explanation of survey design","Удалённая работа, Expert-level, <30 часов/неделя, 1–3 месяца; опыт в customer/UX/market research; желательно онлайн-образование, коучинг, SaaS/B2C; умение объяснять и корректировать вопросы"
+Upwork,Freelance UX Researcher (FR or DE) — User Interviews,"We are looking for a freelance UX researcher to help us conduct user interviews and gather insights for improving our travel platform and products. Key Responsibilities: conduct user interviews with travellers to understand their experiences, pain points, and needs; gather qualitative data through structured/unstructured interviews, surveys, usability tests; manage interview schedules; provide detailed notes and summaries; help understand traveller behaviours and preferences. Requirements: Bachelor’s in UX Research, Data Analysis or related field (or equivalent experience); 3+ years in UX research or related fields; experience conducting user interviews and usability testing; fluency in English and French or German; travel/e-commerce experience is a plus. Preferred Skills: familiarity with research tools, strong organizational skills.","Навыки UX-исследований, проведение интервью, сбор качественных данных, анализ пользовательских предпочтений, организация исследований","Отчёты, заметки по интервью, резюме инсайтов, рекомендации по улучшению UX","Удалённая работа, Intermediate, <30 часов/неделя, 1–3 месяца; желательно опыт в travel/e-commerce, владение английским и французским или немецким; инструменты UX research"
+Upwork,Excel and Google Sheets Expert Needed,"I am looking for an expert proficient in both Excel and Google Sheets to assist with various tasks. The ideal candidate will have extensive experience in data management, analysis, and visualization using these tools. 1st Task: Scrubbing through the list of websites and segregating them based on the website category. If this goes well, I will assign another work that would require more proficiency in Google Sheets including formulas, conditional logics etc.","Навыки работы с Excel и Google Sheets, организация и структурирование данных, базовый анализ",Отсортированные и категоризированные списки сайтов в Excel/Google Sheets,"Удалённая работа, Entry-level, фиксированная оплата $50, возможны последующие задания с формулами и логикой в Sheets"
+Upwork,Data Extraction and LinkedIn Lookup,"I need someone to visit a website listing financial professionals, extract information for non-brokers (first and last names, firm name, years experience) and import it into an Excel sheet. Additionally, they should look up these names on LinkedIn and copy the URL for each person into the Excel sheet.","Навыки извлечения данных, структурирование информации, базовое использование Excel",Excel sheet с данными о профессионалах и ссылками на LinkedIn,"Удалённая работа, Entry-level, <30 часов/неделя, оплата $6–$15/час, однократный проект"
+Upwork,Copy-pasting data from website into Google Sheet: Trade Fair & Exhibition Research,"Task: Trade Fair & Exhibition Research. Please create a structured list of relevant trade fairs and exhibitions from Frankfurt (Germany) and Zurich / Northern Switzerland (Switzerland), for dates from 16.february 2026 until end of December 2026. Create a Google sheet with the following columns: Start-Date, End-Date, Days, Amount of days, City, Country, Name of the trade fair, Slogan, Link to the Exhibitor Directory (or official website if no directory). Notes: make sure links are working and for 2026 dates.","Навыки копирования и структурирования данных, внимательность к деталям",Google Sheet или Excel с заполненными данными по колонкам,"Удалённая работа, Entry-level, фиксированная оплата $10, однократный проект; желательно знание немецкого для корректного копипастинга"
+Upwork,Forecast Budget for Overheads,I need someone who can help create a forecast budget for Overheads that include prepayments. The ideal candidate will have experience in financial analysis and budget forecasting. This part-time role requires intermediate proficiency and involves working closely with me to ensure accurate financial projections.,"Навыки финансового анализа и прогнозирования, работа с Excel, создание бюджета и предоплат",Excel-файл с прогнозным бюджетом,"Удалённая работа, Intermediate, фиксированная оплата $60, однократный проект; опыт финансового анализа и бюджетирования желателен"
+Upwork,"Google Sheets System to Track Costs, Sales, Profit, Bundles & Events","I’m looking for someone to create a custom Google Sheets system for my drinks and desserts business. The sheet must be very easy to use on my phone and automatically calculate costs, revenue, and profit. I want to enter numbers only (e.g., “20 drinks sold”) and have everything else calculated automatically. Must include: Products & Costs Setup, Daily Sales Input (phone-friendly), Weekly & Monthly Summary, Monthly Expense Tracking, Bundles & Deals, Event Tracking, Overview Dashboard. Requirements: Google Sheets only, mobile-friendly, clean and simple, automatic formulas, easy to update prices and costs. Deliverables: fully working Google Sheets file, short explanation of use, minor revisions if needed.","Навыки работы с Google Sheets, формулы и автоматизация, организация данных, расчёт прибыли и расходов, создание пользовательской системы","Полностью рабочий Google Sheets файл с настройками, автоматическими расчетами и dashboard","Удалённая работа, Intermediate, фиксированная оплата $40, ongoing project; мобильная версия, автоматические формулы, чистый и простой интерфейс"
+Upwork,Convert PDF statement into editable PDF template,"I need an experienced designer who can take an existing PDF statement and recreate it as a fully editable PDF. Scope: 1. Recreate the PDF layout exactly 2. Make all text editable 3. Make logos and graphics editable or replace with clean editable versions 4. Match fonts, spacing, alignment, and colors 5. Deliver the finished editable PDF plus the source file used to build it Requirements: Strong experience with Adobe Acrobat Pro and Illustrator or InDesign. Ability to rebuild forms and editable text layers cleanly. Attention to detail for perfect matching. Deliverables: Editable PDF that looks identical to the original. Source files. Instructions on how I can edit the name and address fields myself moving forward.","Точность воспроизведения PDF, умение работать с текстовыми слоями и графикой, аккуратность, знание Adobe Acrobat Pro и Illustrator/InDesign",Editable PDF + исходные файлы,"Средний уровень сложности, внимание к деталям критично, требуется опыт работы с редактируемыми PDF"
+Upwork,Extract Book Metadata from Designed PDF Catalogue into Excel (Semi-Automated),"We are a publishing company looking for an experienced freelancer to extract structured book data from a designed PDF catalogue into Excel. The source file is a professionally designed, multi-page PDF catalogue (not a table-based PDF). Semi-automated extraction with manual validation is required. Scope: Analyze PDF, extract and structure book data into Excel, use automated tools where appropriate (PDF parsing, scripts, Acrobat, Tabula, etc.), perform manual cleanup and validation, deliver a clean Excel file. Required fields per book: Book title, Author, ISBN, Marketing/product description, Cover image (extracted or linked). Deliverables: Excel file with all books, extracted cover images, clear explanation of tools, limitations, and accuracy verification. Accuracy and consistency prioritized over speed.","Работа с PDF и Excel, структурирование данных, внимание к точности, комбинирование автоматизации и ручной проверки, аккуратность, работа с текстом и изображениями","Чистый, структурированный Excel файл; извлечённые обложки; пояснение использованных инструментов и проверок","Intermediate, удалённая работа, более 30 часов в неделю, точность и внимательность критичны, не OCR, designed PDF"
+Upwork,Data Entry from PDF to Excel,Convert 10 pages of PDF bank statements into Excel line by line using a provided template. This task requires attention to detail and accuracy in data entry. Deliverables: Convert 10 pages of PDF to Excel. Ensure data accuracy and completeness.,"Аккуратность и точность при переносе данных из PDF в Excel, внимательность, соблюдение шаблона","Excel файл, заполненный по шаблону","Entry level, фиксированная цена, короткая задача, внимание к деталям критично"
+Upwork,Convert Scanned PDFs to Word Documents (5 Articles),"I’m looking for a detail-oriented freelancer to convert five scanned PDF academic journal articles into clean, accurate Microsoft Word documents. Scope: Convert scanned PDFs into fully editable Word files; ensure 100% accuracy by checking Word text against the original PDFs; preserve basic structure (titles, headings, paragraphs, italics, block quotes); recreate footnotes/endnotes; format all documents in Times New Roman, 12 pt, single-spaced. Deliverables: 5 separate Word (.docx) files, faithful to original content.","Работа с OCR, точность переноса текста, сохранение структуры, внимание к деталям, Word форматирование","5 Word документов (.docx), один файл на статью","Intermediate, фиксированная цена, быстрый срок выполнения, внимание к академической структуре и деталям критично"
+Upwork,Convert PDF to Fillable Forms,"I need someone to convert PDF files into fillable forms so they can be easily sent to others for completion. The ideal candidate should have experience in document conversion and be proficient in using Adobe Acrobat. The task involves making PDFs editable for others to fill in, ensuring they are user-friendly and accessible.","Работа с PDF, внимание к деталям, создание интерактивных форм, удобство для пользователя",Заполняемые PDF-файлы,"Intermediate, почасовая ставка, использование Adobe Acrobat, один разовый проект"
+Upwork,Virtual Assistant Needed to Apply for Online Travel Visas (Form Submissions Only),"We are looking for a reliable and detail-oriented virtual assistant to submit online travel visa applications on various official government websites. We will provide all required information and documents for each applicant. Your job is simply to carefully enter the data and submit the application on the correct website. Examples of websites: Thailand Digital Arrival Card, Aruba ED Card, Sri Lanka ETA, Other similar official travel authorization sites. Your Responsibilities: Accurately enter provided data into online visa forms, Upload documents when required, Double-check all fields before submission, Save confirmation pages / reference numbers, Report back once each application is submitted","Внимание к деталям, правильность ввода данных, аккуратность","Онлайн-формы / подтверждения, отчёт по выполненным заявкам","Надёжный интернет, базовые навыки работы с веб-сайтами, хороший английский, опыт ввода данных; опыт работы с визами не обязателен"
+Upwork,Virtual Assistant for Data Management and Form Submissions,"I'm seeking an experienced Virtual Assistant or Data Entry Specialist to assist with an administrative project involving the preparation and submission for a promotional event. This is a one-time task that will occur during a specific 24-hour window (typically a weekend in EST timezone—I'll share exact details upon selection). All activities must adhere strictly to the event's guidelines, Upwork's terms of service, and all relevant rules and regulations. We prioritize ethical practices, transparency, and integrity in every step. Key Responsibilities: Assist in compiling and organizing data sets (details to be provided after initial discussion). Manually prepare and submit using the provided data. Track progress and details in a shared spreadsheet (e.g., Google Sheets or Excel), including timestamps and any relevant notes.","Точность работы с данными, внимательность к инструкциям, умение вести структурированный учёт в Excel/Google Sheets","Заполненная таблица с данными, отчёт о выполненных действиях и подтверждения","Ручная работа, соблюдение правил, фиксация времени и деталей; короткий проект с фиксированным сроком и возможным бонусом"
+Upwork,AI Strategy and Data Assessment Consultant,"Seeking an expert to evaluate our company's data for AI readiness and provide strategic advice on AI use-cases and roadmap options. The consultant will assess our current data infrastructure and suggest suitable AI applications, including buy vs build options, ROI analysis, and strategic planning.",Оценка готовности данных к использованию ИИ; стратегические рекомендации по кейсам ИИ; анализ инфраструктуры; ROI анализ,Оценка готовности данных к использованию ИИ; стратегические рекомендации по кейсам ИИ; анализ инфраструктуры; ROI анализ,"Экспертный уровень; знание AI Development, AI Implementation; инструменты: Data Visualization, Business Analysis; удалённая работа; проект на 1–3 месяца; <30 часов/нед"
+Upwork,Data Collection Specialist Needed,"We are seeking a skilled freelancer to compile a list of high-earning professionals such as doctors and attorneys. The task involves gathering personal contact information including phone numbers, emails, and mailing addresses. Attention to detail and accuracy are crucial for this role. The ideal candidate will have experience in data collection and entry, ensuring all information is verified and organized efficiently.",Сбор и проверка информации о контактах; точность и аккуратность данных,Список контактов (таблица),"Intermediate; удалённая работа; >30 часов/нед; навыки: Lead Generation, Microsoft Excel; желательно Data Entry, Data Mining"
+Upwork,Large scale data Extraction,"We are looking to extract a large volume of valid and reliable contacts of jewelry sellers and buyers, sourced from major online platforms within the jewelry industry. Two separate contact lists are required: 1,000,000 industry professionals (sellers/wholesalers) and 2,000,000 private individuals (buyers), clearly indicating the source platform. Data quality and reliability are essential.",Проверка точности и валидности контактов; качество данных,"Списки контактов (таблицы), с указанием источника","Fixed-price $1,550; удалённая работа; экспертный уровень; проект одноразовый; навыки: Data Scraping"
+Upwork,Data Scraping for Contact Details,"We are seeking a skilled freelancer to scrape all information of a company and then find the contact details of the CEO of the company. Please go to https://online.fruitlogistica.com/showfloor/categories
+ — all Fresh Products Category — all company details, booth number, country, booth location, website, and then find contact details (Full Name and valid CEO email).",Проверка точности и валидности контактных данных; аккуратность сбора информации,"Таблица с контактами компаний и CEO, включая все указанные поля","Fixed-price $10; удалённая работа; одноразовый проект; Intermediate; навыки: Data Scraping, Web Crawling; желательно Data Mining, Data Entry"
+Upwork,Contact List Enrichment,"Assist with managing and organizing a contact list for Enric. Updating existing contacts, adding new entries, and ensuring all information is accurate and up-to-date.",Точность и полнота данных; правильная организация и актуальность контактной информации.,Обновлённый и расширенный список контактов.,"Entry level; удалённая работа; >30 часов/нед; навыки: Email Marketing, Data Cleaning; проект одноразовый, <1 месяца."
+Upwork,Data Research & Enrichment Specialist,"Build a clean, verifiable database of Ohio plumbing companies using official Ohio Secretary of State business records. Programmatically extract and normalize registered office or statutory agent addresses, match records using Entity Number and Business Name, and enrich the dataset with Street Address, City, State, ZIP, Phone, Email, Owner/Agent name, Website, and number of employees (<5). Ensure 95%+ accuracy and verifiable sources.",Точность и полнота данных; соответствие информации источнику; правильная нормализация и организация данных; способность работать с большими наборами данных.,"Enriched dataset (Excel or CSV) с колонками по инструкции, data dictionary, краткое объяснение метода сбора данных и обработки ошибок.","Intermediate; удалённая работа; <30 часов/нед; одноразовый проект; навыки: Data Entry, Data Mining; опыт работы с государственными реестрами или автоматизацией скрапинга; соблюдение правил rate limit; потенциальное продолжение работы по другим штатам."
+Upwork,Data Researcher – Build Excel Database (MLS + USL) Clubs & Academies | Contacts + Emails,"Build a clean, verified Excel (XLSX) database covering all teams in MLS, USL Championship, USL League One, and USL League Two. Include associated Academy / Youth / Development programs. Each entry must have source links and a Last Verified date. Ensure no guesses for emails; use official websites first, secondary credible sources if needed.",Точность и полнота данных; правильная организация и структурирование; корректность контактной информации; соблюдение правил источников.,"Excel (.xlsx) или Google Sheet с двумя вкладками: CLUBS и ACADEMIES, со всеми указанными полями и ссылками на источники.","Intermediate; удалённая работа; одноразовый проект; навыки: Academic Research, List Building; внимание к деталям; умение работать с большим набором данных; $150 Fixed-price."
+Upwork,We Require 1ML Valid Email Addresses,"Collect 1 million valid leads in the USA (excluding CA, MA, NY, MN, WA) including Contact Name, Company Name, and Email Address. Target companies: commercial cleaning/janitorial, pest control, fire/safety inspection, commercial HVAC, commercial roofing, IT MSPs, business coaching/consulting. Collect owner/founder/CEO or General Manager/President contacts.",Точность и валидность собранных контактов; соответствие указанным отраслям и должностям; полнота данных.,Список контактов (таблица) с указанными полями.,"Intermediate; удалённая работа; контракт с возможностью перехода на full-time; навыки: Data Scraping, Lead Generation; Fixed-price $5,000."
+Upwork,Data Cleansing and Statistical Analysis in Google Sheets,"We are seeking a detail-oriented freelancer to clean up our Google Sheets data and generate various statistical tables. The ideal candidate will have experience in data management and be proficient in using Google Sheets' advanced features. Your tasks will include identifying inconsistencies, organizing data, and creating informative statistical representations. A strong understanding of data analysis techniques will be crucial for this role. If you are passionate about data and can deliver high-quality results, we want to hear from you!","Внимательность к данным, способность выявлять ошибки и несоответствия, умение структурировать данные, создавать статистические таблицы, базовое знание методов анализа данных.","Google Sheets: очищенные данные, статистические таблицы, визуальные представления (если требуется).","Уровень: Intermediate; работа удалённая, меньше 30 часов в неделю, почасовая оплата $25–100; знание Microsoft Excel обязательно."
+Upwork,Data Collection and Analysis Specialist,"I am needing a detailed oriented individual to buildout a pricing matrix base on the attached template. The goal of this project is to gather as much information as possible to make accurate and informed decisions regarding pricing, counties, and supply and demand. We are seeking a specialist to assist with data collection and analysis tasks. The ideal candidate will have experience in data mining and analysis, and be proficient in using Microsoft Excel. The project requires an intermediate level of proficiency and offers a flexible engagement with a part-time commitment.","Внимательность к данным, умение собирать и систематизировать информацию, базовый анализ данных, работа с Excel.","Excel: ценовая матрица, таблицы с собранной и структурированной информацией.","Оплата $5–12/час; удалённая работа, менее 30 часов в неделю, проект менее месяца; базовые навыки data mining и Excel."
+Upwork,Data Analyst - Python,"You will work with multiple transactional, user, and reference datasets to standardise, join, and transform financial data into a clean, analysis-ready structure. The task involves converting raw transaction amounts into real currency values, linking users and transactions, and enabling analysis of behaviour, FX usage, and fraud patterns.
+Tools: SQLite or ETL Script in Python","Способность стандартизировать и объединять данные, базовый анализ финансовых транзакций, аккуратность, внимательность к данным, минимальные навыки Python и SQL.","Структурированные таблицы данных, готовые для анализа, возможно простые скрипты Python/SQL для обработки.",Fixed-price $50; одноразовый проект; удалённая работа; entry-level.
+Upwork,Data Specialist for Excel Compilation,"I am seeking a detail-oriented Data Specialist to compile information from multiple data sources into a well-structured Excel workbook. The primary responsibility will be to systematically review, document, and organize key secondary datasets that are relevant to our work on livelihoods, livestock, health, and climate. The ideal candidate should have experience in data management, strong attention to detail, and proficiency in Excel and programming. Also, ensuring accuracy, consistency, and completeness of all entries will be essential.
+
+This role may also involve scraping data from online sources where necessary. Specifically, the candidate will be responsible for compiling a clear and structured overview of each dataset, including:
+
+Dataset name
+
+Coverage (geographical, temporal)
+
+Key variables and relevance to our research
+
+Limitations and potential data constraints
+
+Proper formatting and organization in Excel
+
+Final deliverable: comprehensive Excel workbook and notes in Word; some data in panel form.","Внимательность к данным, умение собирать и структурировать информацию, точность, аккуратность, базовые навыки Excel и data entry.",Excel workbook с структурированными данными; Word-файл с заметками по каждому источнику; панельные данные в отдельных случаях.,"Оплата $10–15/час; удалённая работа; проект одноразовый, менее месяца; может потребоваться лёгкий скрейпинг данных."
+Upwork,Website Scrapping Project with github action hosting,"Hey, I have a simple data scrapping work that needs everyday data scrapping of over 3k records from an internal website. It needs to host on github cloud so no server is needed.","Умение извлекать данные с сайта, структурировать записи, аккуратность, базовое знание Python и GitHub.","GitHub-hosted скрипт для ежедневного сбора данных; структурированные данные (например, CSV или таблица).","Entry-level, удалённая работа, <30 часов/неделя, проект менее месяца, оплата $15–35/час."
+Upwork,Kaito Leaderboard Data Export,"I need complete leaderboard data exported from https://www.kaito.ai/project-leaderboards
+
+Scope:
+For every project listed, scrape the full leaderboard (scroll/paginate to get all KOLs, not just top 20) across all 5 timeframes: 7D, 30D, 3M, 6M, 12M.
+
+Project fields to capture: project name, Project X handle, category, TGE status.
+KOL fields per row: Rank, Name, Twitter handle, Mindshare, Smart Followers, Followers.
+
+Deliverables: Google Sheet with 6 tabs — Projects, 7D, 30D, 3M, 6M, 12M; all projects’ leaderboards sorted by project_name then rank.","Внимательность к данным, аккуратность при сборе и структурировании информации, базовый веб-скрейпинг или ввод данных.","Google Sheets: 6 табов с данными по проектам и их лидерам (KOLs), структурированные таблицы.",Fixed-price $50; удалённая работа; проект одноразовый; уровень Intermediate; минимальные навыки Python/SAS — nice-to-have.
+Upwork,Data Scraping for Contact Details,"We are seeking a skilled freelancer to scrape all information of a company and then find the contact details of the CEO of the company.
+
+Please go to https://online.fruitlogistica.com/showfloor/categories
+ — we need all Fresh Products Category — all company details, booth number, country, booth location, website — everything that appears there and then find the contact details (Full Name and valid CEO email).","Внимательность к данным, умение собирать и структурировать информацию, базовый ресёрч для поиска контактов.",Структурированная таблица (Excel/Google Sheets) с информацией о компаниях и контактами CEO.,"Fixed-price $10; удалённая работа; одноразовый проект; Intermediate; навыки data scraping и web crawling, базовый data entry."
+Upwork,Scrape wordpress,"https://wordpress.com/discover/tags?selectedTag=garmin
+
+Scrape 5,000 blogs to export the following information:
+
+blog_url
+
+Title
+
+author_name
+
+email
+
+If there is no email leave blank.","Внимательность к данным, аккуратность при сборе и структурировании информации, базовый ресёрч и скрейпинг.","Структурированная таблица (Excel/Google Sheets) с URL блогов, названием, автором и email (если есть).",Fixed-price $30; удалённая работа; одноразовый проект; Intermediate; навыки data scraping и WordPress.
+Upwork,Large scale data Extraction,"We are looking to extract a large volume of valid and reliable contacts of jewelry sellers and buyers, sourced from major online platforms within the jewelry industry. Two separate contact lists are required: 1,000,000 industry professionals (sellers/wholesalers) and 2,000,000 private individuals (buyers), clearly indicating the source platform. Data quality and reliability are essential.",Проверка точности и валидности контактов; качество данных,"Списки контактов (таблицы), с указанием источника","Fixed-price $1,550; удалённая работа; экспертный уровень; проект одноразовый; навыки: Data Scraping"
+Upwork,Data Scraping for Contact Details,"We are seeking a skilled freelancer to scrape all information of a company and then find the contact details of the CEO of the company. Please go to https://online.fruitlogistica.com/showfloor/categories
+ — all Fresh Products Category — all company details, booth number, country, booth location, website, and then find contact details (Full Name and valid CEO email).",Проверка точности и валидности контактных данных; аккуратность сбора информации,"Таблица с контактами компаний и CEO, включая все указанные поля","Fixed-price $10; удалённая работа; одноразовый проект; Intermediate; навыки: Data Scraping, Web Crawling; желательно Data Mining, Data Entry"
+Upwork,Contact List Enrichment,"Assist with managing and organizing a contact list for Enric. Updating existing contacts, adding new entries, and ensuring all information is accurate and up-to-date.",Точность и полнота данных; правильная организация и актуальность контактной информации.,Обновлённый и расширенный список контактов.,"Entry level; удалённая работа; >30 часов/нед; навыки: Email Marketing, Data Cleaning; проект одноразовый, <1 месяца."
+Upwork,Data Research & Enrichment Specialist,"Build a clean, verifiable database of Ohio plumbing companies using official Ohio Secretary of State business records. Programmatically extract and normalize registered office or statutory agent addresses, match records using Entity Number and Business Name, and enrich the dataset with Street Address, City, State, ZIP, Phone, Email, Owner/Agent name, Website, and number of employees (<5). Ensure 95%+ accuracy and verifiable sources.",Точность и полнота данных; соответствие информации источнику; правильная нормализация и организация данных; способность работать с большими наборами данных.,"Enriched dataset (Excel or CSV) с колонками по инструкции, data dictionary, краткое объяснение метода сбора данных и обработки ошибок.","Intermediate; удалённая работа; <30 часов/нед; одноразовый проект; навыки: Data Entry, Data Mining; опыт работы с государственными реестрами или автоматизацией скрапинга; соблюдение правил rate limit; потенциальное продолжение работы по другим штатам."
+Upwork,Data Researcher – Build Excel Database (MLS + USL) Clubs & Academies | Contacts + Emails,"Build a clean, verified Excel (XLSX) database covering all teams in MLS, USL Championship, USL League One, and USL League Two. Include associated Academy / Youth / Development programs. Each entry must have source links and a Last Verified date. Ensure no guesses for emails; use official websites first, secondary credible sources if needed.",Точность и полнота данных; правильная организация и структурирование; корректность контактной информации; соблюдение правил источников.,"Excel (.xlsx) или Google Sheet с двумя вкладками: CLUBS и ACADEMIES, со всеми указанными полями и ссылками на источники.","Intermediate; удалённая работа; одноразовый проект; навыки: Academic Research, List Building; внимание к деталям; умение работать с большим набором данных; $150 Fixed-price."
+Upwork,We Require 1ML Valid Email Addresses,"Collect 1 million valid leads in the USA (excluding CA, MA, NY, MN, WA) including Contact Name, Company Name, and Email Address. Target companies: commercial cleaning/janitorial, pest control, fire/safety inspection, commercial HVAC, commercial roofing, IT MSPs, business coaching/consulting. Collect owner/founder/CEO or General Manager/President contacts.",Точность и валидность собранных контактов; соответствие указанным отраслям и должностям; полнота данных.,Список контактов (таблица) с указанными полями.,"Intermediate; удалённая работа; контракт с возможностью перехода на full-time; навыки: Data Scraping, Lead Generation; Fixed-price $5,000."
+Upwork,Data Cleansing and Statistical Analysis in Google Sheets,"We are seeking a detail-oriented freelancer to clean up our Google Sheets data and generate various statistical tables. The ideal candidate will have experience in data management and be proficient in using Google Sheets' advanced features. Your tasks will include identifying inconsistencies, organizing data, and creating informative statistical representations. A strong understanding of data analysis techniques will be crucial for this role. If you are passionate about data and can deliver high-quality results, we want to hear from you!","Внимательность к данным, способность выявлять ошибки и несоответствия, умение структурировать данные, создавать статистические таблицы, базовое знание методов анализа данных.","Google Sheets: очищенные данные, статистические таблицы, визуальные представления (если требуется).","Уровень: Intermediate; работа удалённая, меньше 30 часов в неделю, почасовая оплата $25–100; знание Microsoft Excel обязательно."
+Upwork,Data Collection and Analysis Specialist,"I am needing a detailed oriented individual to buildout a pricing matrix base on the attached template. The goal of this project is to gather as much information as possible to make accurate and informed decisions regarding pricing, counties, and supply and demand. We are seeking a specialist to assist with data collection and analysis tasks. The ideal candidate will have experience in data mining and analysis, and be proficient in using Microsoft Excel. The project requires an intermediate level of proficiency and offers a flexible engagement with a part-time commitment.","Внимательность к данным, умение собирать и систематизировать информацию, базовый анализ данных, работа с Excel.","Excel: ценовая матрица, таблицы с собранной и структурированной информацией.","Оплата $5–12/час; удалённая работа, менее 30 часов в неделю, проект менее месяца; базовые навыки data mining и Excel."
+Upwork,Data Analyst - Python,"You will work with multiple transactional, user, and reference datasets to standardise, join, and transform financial data into a clean, analysis-ready structure. The task involves converting raw transaction amounts into real currency values, linking users and transactions, and enabling analysis of behaviour, FX usage, and fraud patterns.
+Tools: SQLite or ETL Script in Python","Способность стандартизировать и объединять данные, базовый анализ финансовых транзакций, аккуратность, внимательность к данным, минимальные навыки Python и SQL.","Структурированные таблицы данных, готовые для анализа, возможно простые скрипты Python/SQL для обработки.",Fixed-price $50; одноразовый проект; удалённая работа; entry-level.
+Upwork,Data Specialist for Excel Compilation,"I am seeking a detail-oriented Data Specialist to compile information from multiple data sources into a well-structured Excel workbook. The primary responsibility will be to systematically review, document, and organize key secondary datasets that are relevant to our work on livelihoods, livestock, health, and climate. The ideal candidate should have experience in data management, strong attention to detail, and proficiency in Excel and programming. Also, ensuring accuracy, consistency, and completeness of all entries will be essential.
+
+This role may also involve scraping data from online sources where necessary. Specifically, the candidate will be responsible for compiling a clear and structured overview of each dataset, including:
+
+Dataset name
+
+Coverage (geographical, temporal)
+
+Key variables and relevance to our research
+
+Limitations and potential data constraints
+
+Proper formatting and organization in Excel
+
+Final deliverable: comprehensive Excel workbook and notes in Word; some data in panel form.","Внимательность к данным, умение собирать и структурировать информацию, точность, аккуратность, базовые навыки Excel и data entry.",Excel workbook с структурированными данными; Word-файл с заметками по каждому источнику; панельные данные в отдельных случаях.,"Оплата $10–15/час; удалённая работа; проект одноразовый, менее месяца; может потребоваться лёгкий скрейпинг данных."
+Upwork,Website Scrapping Project with github action hosting,"Hey, I have a simple data scrapping work that needs everyday data scrapping of over 3k records from an internal website. It needs to host on github cloud so no server is needed.","Умение извлекать данные с сайта, структурировать записи, аккуратность, базовое знание Python и GitHub.","GitHub-hosted скрипт для ежедневного сбора данных; структурированные данные (например, CSV или таблица).","Entry-level, удалённая работа, <30 часов/неделя, проект менее месяца, оплата $15–35/час."
+Upwork,Kaito Leaderboard Data Export,"I need complete leaderboard data exported from https://www.kaito.ai/project-leaderboards
+
+Scope:
+For every project listed, scrape the full leaderboard (scroll/paginate to get all KOLs, not just top 20) across all 5 timeframes: 7D, 30D, 3M, 6M, 12M.
+
+Project fields to capture: project name, Project X handle, category, TGE status.
+KOL fields per row: Rank, Name, Twitter handle, Mindshare, Smart Followers, Followers.
+
+Deliverables: Google Sheet with 6 tabs — Projects, 7D, 30D, 3M, 6M, 12M; all projects’ leaderboards sorted by project_name then rank.","Внимательность к данным, аккуратность при сборе и структурировании информации, базовый веб-скрейпинг или ввод данных.","Google Sheets: 6 табов с данными по проектам и их лидерам (KOLs), структурированные таблицы.",Fixed-price $50; удалённая работа; проект одноразовый; уровень Intermediate; минимальные навыки Python/SAS — nice-to-have.
+Upwork,Data Scraping for Contact Details,"We are seeking a skilled freelancer to scrape all information of a company and then find the contact details of the CEO of the company.
+
+Please go to https://online.fruitlogistica.com/showfloor/categories
+ — we need all Fresh Products Category — all company details, booth number, country, booth location, website — everything that appears there and then find the contact details (Full Name and valid CEO email).","Внимательность к данным, умение собирать и структурировать информацию, базовый ресёрч для поиска контактов.",Структурированная таблица (Excel/Google Sheets) с информацией о компаниях и контактами CEO.,"Fixed-price $10; удалённая работа; одноразовый проект; Intermediate; навыки data scraping и web crawling, базовый data entry."
+Upwork,Scrape wordpress,"https://wordpress.com/discover/tags?selectedTag=garmin
+
+Scrape 5,000 blogs to export the following information:
+
+blog_url
+
+Title
+
+author_name
+
+email
+
+If there is no email leave blank.","Внимательность к данным, аккуратность при сборе и структурировании информации, базовый ресёрч и скрейпинг.","Структурированная таблица (Excel/Google Sheets) с URL блогов, названием, автором и email (если есть).",Fixed-price $30; удалённая работа; одноразовый проект; Intermediate; навыки data scraping и WordPress.
+wellfound.com,Associate Editor – HomeLight,"Produce or update 40-60 pieces of real estate-oriented content per month
+
+Conceptualize and develop blog articles optimized for high search engine visibility, with a particular emphasis on localized real estate content and resources
+
+Work collaboratively with a team of editorial assistants to collect subject matter expertise, data, and research for inclusion in articles
+
+Leverage AI tools to enhance efficiency
+
+Verify the accuracy of information in drafts and incorporate appropriate citations and attributions
+
+Incorporate supplementary features into blog articles, such as sidebars, Table of Contents (TOC), hyperlinks, summary boxes, and other interactive elements to enhance reader engagement
+
+Update existing content with up-to-date data, links, and sources, ensuring its relevance and accuracy
+
+Review and edit content to conform to AP and HomeLight’s internal style, and maintain consistency in brand voice and tone
+
+Proofread for typos and errors
+
+Monitor and manage content production progress using Airtable, ensuring tasks stay on schedule and any changes or updates are recorded accurately
+
+Partner with the editorial and SEO teams to identify and carry out quarterly content strategies, aligning with overarching business goals","Количество и качество созданного контента
+
+Соответствие внутреннему стилю HomeLight и AP Style
+
+SEO-оптимизация и актуальность данных
+
+Умение работать в команде и самостоятельно, соблюдение сроков","Опубликованные и обновлённые статьи / блог-посты на платформе HomeLight
+
+Отчётность по прогрессу в Airtable","1-2 года опыта в написании и редактировании (желательно в недвижимости или смежных областях)
+
+Опыт или готовность работать с AI-инструментами
+
+Гибкость, умение адаптироваться к приоритетам
+
+Офисные дни: Tue, Wed, Thu, Сан-Франциско
+
+Visa Sponsorship: нет; Relocation: разрешено
+
+Базовая ЗП: $55k–$70k"
+wellfound.com,"Data Quality Engineer, Data Platform – Sigma360","Build automated data quality checks on ingested and normalized tables (schema, nulls, duplicates, ranges, consistency)
+
+Validate that source integrations are working as expected (new content appears on schedule and matches source-of-truth expectations)
+
+Create drift and change detection for recurring ingests (volume deltas, distribution shifts, unexpected changes)
+
+Implement release gates so suspicious or broken data does not ship downstream
+
+Maintain dashboards and alerts so data health is visible and actionable
+
+Partner with data engineering on quality standards, test coverage, and debugging workflows for pipelines and integrations
+
+Partner with QA and backend teams on end-to-end checks confirming the UI/API returns correct, high-quality data
+
+Work with Databricks, Python, PySpark, pandas, Postgres, Neo4j","Корректность данных от источника до UI/API
+
+Эффективность автоматических проверок (снижение дефектов в продакшене)
+
+Умение работать автономно и сообщать о проблемах
+
+Соблюдение SLA/кадра выполнения проверок","Автоматические проверки данных, отчёты и дашборды
+
+Документированные подтверждения корректности данных
+
+Исправленные и подтверждённые дефекты данных","2+ года опыта (QA automation, data engineering, analytics engineering)
+
+SQL и Python, pandas обязательны
+
+Опыт с Spark/Databricks желателен
+
+Remote, но с перекрытием минимум 4 часов с NYC business hours
+
+Visa Sponsorship нет; Relocation разрешено
+
+Базовая ЗП: $80k–120k"
+wellfound.com,Staff Software Engineer,"Zippy was founded with one mission: to make getting a loan for a manufactured home simple, fast, and fully online. We believe modern manufactured homes are affordable, well-built, eco-friendly, and stylish, but finding a lender who understands this market can be challenging. That’s why Zippy focuses exclusively on manufactured home loans, offering a seamless, digital experience.
+
+Headquartered in Dallas, TX, with an office in Tempe, AZ, Zippy provides home loans and insurance to manufactured home buyers throughout the United States. Our remote-first team is spread across cities like Dallas, Houston, Knoxville, Omaha, Philadelphia, Phoenix, and several other states and cities. Backed by institutional investors, we offer competitive pay, stock options, and excellent benefits. At Zippy, we pride ourselves on our commitment to finance happiness through the power of home. We are dedicated to enhancing consumers' financial outcomes and tackling the affordable housing crisis through cutting-edge technology and innovative solutions.
+
+The Role
+As a Staff Engineer, you are a recognized expert and force multiplier across the organization. You’ll architect multi-system solutions, define technical standards, and drive high-impact initiatives such as platform migrations and reliability programs. You’ll mentor engineers across teams and partner with leadership to shape Zippy’s technical direction.
+
+Responsibilities
+
+Architect large, multi-system technical solutions with long-term scalability.
+
+Define and drive adoption of org-wide standards, frameworks, and reference architectures.
+
+Set domain-level SLOs and reliability strategies.
+
+Lead security and threat modeling initiatives across multiple systems.
+
+Guide technical roadmaps in collaboration with senior leadership.
+
+Mentor multiple engineers across the org and run design reviews.
+
+Deliver measurable improvements in org-level metrics (e.g., MTTR, deployment frequency).
+
+Role Prerequisites
+
+Extensive experience architecting distributed systems at scale.
+
+Deep expertise in cloud, observability, and security practices.
+
+Strong API design and testing methodology background.
+
+Ability to drive consensus across teams and resolve conflicts constructively.
+
+9+ years of professional software development experience.
+
+Demonstrated success in org-wide initiatives.
+
+Important Applicant Information
+While many of our interviews are conducted virtually, all applicants should be prepared to potentially meet in person as part of the process.
+Please note that we are currently only hiring candidates who reside in certain U.S. states.
+
+Total Rewards
+
+Competitive Compensation: salary + annual bonuses
+
+Equity for All
+
+Remote Work
+
+Comprehensive Health Coverage
+
+Flexible Spending Accounts
+
+Training & Licensing Support
+
+Paid Time Off
+
+Wellbeing Programs
+
+Parental Leave
+
+No Meeting Wednesdays
+
+Vibrant Slack Community
+
+Career Growth
+
+Core Values: Lead with Passion, Own It, Build a Better Way, Results Driven, and The Golden Rule
+
+Diversity & Inclusion focus","Архитектура распределённых систем
+
+Техническая экспертиза в облаке, безопасности, наблюдаемости
+
+Проектирование и тестирование API
+
+Лидерство, наставничество, организация инициатив
+
+Опыт реализации org-wide проектов","Полный цикл проектирования и внедрения решений
+
+Документирование и стандартизация процессов
+
+Улучшение метрик организации","Удалённая работа (только США)
+
+9+ лет опыта разработки
+
+Возможны встречи в процессе интервью
+
+Ограничение по штатам проживания"
+wellfound.com,Product Manager,"Build a safer world with us, one incident at a time.
+
+Ambient.ai is a unified, AI-powered physical security platform helping the world’s leading enterprises reduce risk, improve operational efficiency, and gain critical insights. Seven of the top 10 U.S. technology companies, along with multiple Fortune 500 organizations, rely on Ambient.ai to modernize their physical security infrastructure.
+
+Our platform uses advanced AI and computer vision to seamlessly integrate with existing camera and sensor systems, enabling real-time monitoring and proactive threat detection. By reducing false alarms by over 95%, Ambient.ai allows security teams to focus on real threats and prevent incidents before they occur.
+
+Founded in 2017 and backed by Andreessen Horowitz, Y Combinator, and Allegion Ventures, Ambient.ai is a Series B company on a mission to make every security incident preventable.
+
+Ready to learn more? Connect with us on LinkedIn and YouTube
+
+Position Overview:
+
+As an early member of the product team, you will oversee and drive all phases of product feature development for a substantial surface area of the product. This includes end-to-end ownership of the roadmap, strategy, and execution for our large enterprise customers. In this role, you will work cross-functionally across sales, marketing, engineering, and leadership to guide products from conception to launch by connecting the technical and business worlds. You will also engage extensively with external customers to better understand how we can improve current products while also bringing new features and value to support their needs.
+
+At Ambient, product managers have a direct impact on our growth and success in the market. We are creating a new category in the enterprise physical security market, and this role puts you right at the heart of an industry transformation.
+
+The impact you'll make:
+
+Work with a cross-functional team to own and drive the product roadmap, strategy, execution, and long-term vision
+
+Drive new feature developments from start to finish
+
+Run user research, usability studies, and data-driven experiments to inform product direction
+
+Establish, monitor, and measure success metrics after deployment
+
+The skills you'll bring to Ambient.ai:
+
+3+ years experience in product management, with demonstrated experience in building and shipping products for enterprise customers
+
+B2B SaaS background, with experience working directly with enterprise customers
+
+Experience managing ambiguity, complexity, and interdependencies within a product development cycle
+
+Define and analyze metrics that inform the success of products
+
+Strong communication and project management skills with the ability to work with multiple stakeholders, manage stakeholder relationships, and prioritize stakeholder requests
+
+Proactive, resourceful, and able to excel in a fast-paced environment
+
+[Nice to Have] Experience with video or security products
+[Nice to Have] Experience working with AI Researchers
+
+Why join us:
+
+We are creating an entirely new category within a 180+ billion-dollar physical security industry and looking for team members who are also passionate about our mission to prevent every security incident possible
+
+We partner with an incredible customer roster of F500 companies, including Adobe, TikTok, Gap and SentinelOne
+
+Regular Full-time employees receive stock options for the opportunity to share ownership in the success of our company
+
+Comprehensive health + welfare package (Medical, Dental, Vision, Life, EAP, Legal Services, 401k plan)
+
+We offer flexible time off to rest and recharge, including Winter Break (time off between Christmas and New Year’s for most roles, depending on customer demand)
+
+The latest tech and awesome swag delivered to your door
+
+Enjoy a full range of opportunities to connect with your awesome co-workers","Опыт работы Product Manager с B2B SaaS и крупными клиентами
+
+Умение вести продуктовый цикл от идеи до запуска
+
+Навыки взаимодействия с командой и внешними клиентами
+
+Способность работать в условиях неопределённости и сложной структуры продукта
+
+Умение определять и анализировать метрики успеха","Продуктовые решения и функции для крупного B2B продукта, внедрённые в работу клиентов
+
+Измеряемый успех через метрики после релиза","Удалённая работа только в США (в твоём случае — возможна работа из-за границы, если согласуют)
+
+Опыт работы с видео- или безопасностными продуктами будет плюсом
+
+Сертификаты или опыт работы с AI Researchers — не обязательно, но желательны"
+wellfound.com,Product Manager,"ABOUT US
+
+UpCodes (YC S17) is a comprehensive compliance and product research platform that accelerates design to construction in the AEC industry. The construction industry suffers from unnecessary costs and complexity, and every year, billions of dollars are wasted on rework. We’re committed to delivering easy-to-use tools that help designers and builders spend less time finding the right compliance and product resources and more time designing and building.
+
+With over 800,000 monthly active users, the challenge lies in managing and meeting increasingly comprehensive and rapidly changing codes, assemblies, and building products—everything that creates the housing, schools, hospitals, bridges, and train stations that we use every day.
+
+ABOUT THE ROLE
+
+We operate in a highly complex and opaque domain and strongly believe in working with our users to find easy-to-use solutions. We’re looking for a uniquely talented Product Manager to own our core product (the heart of everything we do) and shape its future direction. We need someone who can wrangle complexity, talk with users, and come up with sensible, simple ideas.
+
+As our second Product Manager, you’ll report directly to our Product Lead and collaborate closely with the CEO, playing a pivotal role in maintaining our competitive edge as we continue to grow as a compound startup. You’ll also work closely with our users and engineering team to create hypotheses, test your assumptions, and develop specs. Given that deciding what to build and ironing out the details is one of our toughest challenges, you'll find that we have a very open environment where we encourage debate and input from lots of stakeholders.
+
+WHAT YOU’LL DO
+
+User research: own user research and discovery efforts, engage with customers, study analytics to inform product decisions
+
+Roadmapping and prioritization: work with founders to set product strategy and roadmap, prioritize engineering tickets
+
+Collaborate cross-functionally with design, engineering, and subject matter experts
+
+Develop UI/UX solutions with design team, create wireframes, maintain feedback loop
+
+Drive collaboration, integrate perspectives, establish clear decisions
+
+Communication and documentation: document all decisions clearly in a fully distributed, async team
+
+THE IDEAL CANDIDATE
+
+2–4 years of end-to-end product development experience in B2B SaaS, ideally early-stage or fast-growing companies
+
+End-to-end ownership of features or products
+
+Comfortable conducting user interviews
+
+Strong design sense and focus on usability
+
+Open to feedback, thrives in fast-paced environments
+
+Strong communication and interpersonal skills
+
+Data-driven decision making
+
+Detail-oriented, raising team standards
+
+Bonus: experience with compliance tech, Amplitude, Figma","Опыт Product Manager в B2B SaaS (особенно early-stage)
+
+Навыки user research и коммуникации с клиентами
+
+Умение вести продуктовый цикл от идеи до запуска
+
+Приоритизация задач, работа с кросс-функциональными командами
+
+Дизайн и UX-чувствительность
+
+Способность работать в удалённой, асинхронной среде
+
+Аналитика и принятие решений на основе данных","Полностью реализованные продуктовые функции
+
+Оптимизированный пользовательский опыт, улучшение метрик и NPS
+
+Документированные продуктовые решения","Удалённая работа из США (в твоём случае — возможна согласованная работа из-за границы)
+
+Опыт с compliance tech и инструментами Amplitude/Figma — плюс, но не обязателен
+
+Работа в ранней стадии компании, требующая высокой автономии"
+wellfound.com,Product Manager,"Lead a product team responsible for building customer-facing features and AI-powered workflows that simplify complex permitting processes
+Drive the full product lifecycle: discovery, prioritization, design, development, launch, and iteration
+Partner closely with engineering, design, operations, and sales to deliver high-impact features that create measurable customer value
+Work directly with users to deeply understand pain points and translate them into intuitive solutions
+Define and communicate product strategy, goals, and success metrics across teams and leadership
+Mentor and guide other product managers, setting standards for product process, collaboration, and execution","Product management experience (3+ лет) с успешной реализацией продуктов в стартапах или быстрорастущих компаниях
+
+Лидерство в управлении продуктовыми командами
+
+Умение формировать видение продукта, расставлять приоритеты, добиваться согласованности в кросс-функциональных командах
+
+Решение проблем и работа в условиях неопределённости
+
+Коммуникация и сотрудничество с инженерией, дизайном, операциями, продажами и пользователями
+
+Техническая грамотность и понимание разработки ПО — плюс","Полный жизненный цикл продукта: от идеи до запуска и итераций
+
+Интуитивные решения для пользователей
+
+Документированные стратегии, цели и метрики успеха
+
+Руководство другими менеджерами продукта","Удалённая работа для США, гибрид NYC (3 дня в офисе в неделю)
+
+Конкурентная зарплата и опционы
+
+Медицинская, стоматологическая и офтальмологическая страховка
+
+Гибкий PTO и оплачиваемый отпуск по уходу за семьёй
+
+Компенсация за домашний офис и оборудование"
+wellfound.com,Product Manager,"Own the product roadmap end-to-end, translating company strategy and customer needs into clear, prioritized initiatives.
+Partner closely with engineering, design, and go-to-market teams to scope, ship, and iterate on high-quality product experiences.
+Gather and synthesize inputs from customers, sales, support, data, and leadership to inform product decisions.
+Write clear product requirements and success metrics that enable teams to execute with speed and autonomy.
+Balance short-term delivery with long-term product vision, making pragmatic tradeoffs in a fast-moving environment.
+Drive alignment and accountability across stakeholders, communicating progress, risks, and outcomes.
+Use data and customer feedback to evaluate impact, learn quickly, and continuously improve the product.","Опыт в управлении продуктами или консалтинге (4+ года)
+
+Опыт работы с техническими командами (1+ год)
+
+Знание интеграционных технологий: API, JSON, XML, middleware
+
+Навыки управления проектами и работы с несколькими сложными проектами одновременно
+
+Решение проблем и критическое мышление
+
+Понимание B2B SaaS платформ, облачных технологий и интеграций корпоративного ПО
+
+Коммуникация с техническими и нетехническими участниками
+
+Управление клиентами и заинтересованными сторонами","Приоритетные инициативы на дорожной карте продукта
+
+Высококачественные продуктовые решения, от scoping до итераций
+
+Документированные требования к продукту и метрики успеха
+
+Выравнивание и отчетность для всех заинтересованных сторон","Удалённая работа для Канады и США
+
+Фокус на Generative AI, системах и UI/UX
+
+Понимание корпоративных IT-сред, протоколов безопасности и стандартов комплаенса — плюс"
+wellfound.com,"Product Manager, Consumer","Own development of fan-facing ticketing and content features
+Serve as the product lead for Jump’s marketing technology domain, working with clients to deliver enterprise-grade tools for attribution, audience management, sponsorship tracking, analytics instrumentation, and agency coordination
+Own third-party API integrations end-to-end, ensuring robust, scalable solutions
+Support day-to-day operations by triaging bugs, feature requests, and other client needs
+Lead core product processes such as backlog grooming, sprint readiness, and workflow optimization
+Partner with engineering, design, and customer success to refine requirements, remove blockers, and ensure smooth delivery
+Collaborate with the broader product team on roadmap alignment and prioritization across multiple stakeholders and projects
+Define success metrics, gather feedback, and iterate on AI-driven features","Опыт в продукт-менеджменте (2+ года)
+
+Опыт с CRM, сегментацией, маркетинговой автоматизацией или аналитическими платформами
+
+Управление сложными дорожными картами и взаимодействие с внешними клиентами
+
+Знание AI-инструментов и любопытство к экспериментам
+
+Способность работать автономно в условиях высокой неопределенности
+
+Сотрудничество и ответственность","Функциональные возможности для фанатов (веб и мобильные)
+
+Маркетинговые технологии и инструменты для клиентов
+
+Интеграции сторонних API
+
+Оптимизация процессов продукта и итерации на основе метрик и обратной связи","Удалённая работа по США, офис в Лос-Анджелесе
+
+Фокус на AI-инструментах и персонализации опыта фанатов
+
+Опыт в ecommerce или B2B2C — плюс, но не обязателен
+
+Опыт управления мобильными приложениями — плюс, но не обязателен"
+wellfound.com,Operations Manager,"Lead strategic initiatives to improve student experience, oversee a team of student-experience professionals, build processes and systems to scale operations and improve student learning, retention, placement, and satisfaction. Collaborate cross-functionally with product, learning, and engineering teams. Own metrics and projects end-to-end.","Опыт в операциях или консалтинге в D2C, EdTech или Healthcare; аналитика и оптимизация метрик; умение управлять командой; стратегия + исполнение; способность работать в быстро меняющейся среде.","End-to-end управление операциями, реализация инициатив по улучшению процессов и student experience, отчеты и метрики для руководства.","3+ лет опыта в операциях/консалтинге, желательно EdTech/Healthcare/D2C; готовность работать удаленно в США; сильные аналитические и организационные навыки; willingness “get hands dirty”; бонус: MBA, опыт онлайн-курсов, опыт в стартапе."
+wellfound.com,Business Operations Manager,"Act as an internal consultant to leadership, driving special projects across operations, strategy, finance, GTM, product, and people. Identify operational gaps, develop recommendations, implement solutions, and build processes, frameworks, and dashboards to improve execution as the company scales. Support executive decisions and company-wide communication. Flexibly handle business priorities with impact.","Опыт в бизнес-операциях, консалтинге, инвестиционном банкинге или стартапах; умение решать проблемы и доводить их до исполнения; работа в условиях неопределенности; аналитические навыки; управление несколькими потоками работы; коммуникация с руководством.","Ведение и выполнение кросс-функциональных проектов, разработка и внедрение процессов и инструментов для масштабирования компании, подготовка аналитики и материалов для руководства, достижение измеримых бизнес-результатов.","2+ лет опыта в бизнес-операциях или схожей среде; сильные навыки решения проблем и исполнения; опыт работы с данными и финансовыми моделями; готовность работать полностью удаленно в США; бонус: опыт консалтинга, PE/IB, SaaS/B2B, построение операционных ритмов и метрик."
+wellfound.com,Operations Manager,"Manage day-to-day operations, ensuring alignment with organizational goals and SOPs. Define, track, and analyze KPIs and operational metrics. Establish quality assurance protocols. Collaborate with client success, sales, and internal departments to improve client experience and retention. Coach, mentor, and lead operations team. Identify operational challenges and implement process improvements to support company growth.","Опыт управления операциями (5+ лет), работа с KPI, лидерство и развитие команды, аналитические способности, решение проблем, управление кросс-функциональными процессами, способность масштабировать процессы и команды в быстрорастущей компании.","Эффективная реализация операционных процессов, улучшение KPI, повышение продуктивности команды, рост клиентского удержания, внедрение улучшений и масштабирование операций.","5 лет опыта в операционном управлении; опыт работы в быстрорастущих компаниях; навыки лидерства, коучинга, управления KPI; владение операционными и аналитическими инструментами; степень бакалавра в бизнесе, операциях или смежных областях; Six Sigma сертификат — бонус. Работа в офисе Detroit, полная занятость."
+wellfound.com,Operations Manager (Regional / West),"Manage operational and financial performance across ~120 parking facilities. Build repeatable processes, manage vendors, optimize pricing and enforcement strategies, scale operational excellence. Partner with Sales, Product, and Partner Success teams. Lead enforcement team and City Managers. Design and automate workflows, implement AI-enabled operational solutions, travel ~20% for site visits.","3–5+ лет опыта в операциях/field ops; управление многосайтовыми портфелями; аналитические и операционные навыки; создание систем, SOP, playbooks; управление подрядчиками и командами; способность работать в стартапе с высокой неопределенностью; готовность к частым командировкам; коммуникация и кросс-функциональное взаимодействие.",Эффективные процессы и повторяемые операционные модели; увеличение доходности и эффективности площадок; надежная работа поставщиков; рост команды; внедрение автоматизации и аналитических инструментов; соблюдение KPI и SLA.,"Полная удалённая работа (США); готовность к ~6 неделям поездок в год; опыт многоплощадочных операций; опыт работы в стартапах, логистике, мобильности или недвижимости; навыки аналитики и системного проектирования; proactive mindset."
+wellfound.com,Accounting & Operations Manager,"*""Human Ventures is seeking a highly organized and experienced Accounting & Operations Manager to own the day-to-day accounting and back-office operations across our entire platform.
+
+This role is focused on ensuring accurate bookkeeping, strong operational processes, and well-managed administrative systems across payroll, AP/AR, banking, tax coordination, insurance, and legal operations. You will work directly with the CFO and other senior leadership, serving as the primary execution lead for accounting and operational workflows while supporting finance and fund-related needs as required.
+
+This role is designed for an independent operator who thrives in fast-paced, entrepreneurial environments and takes full ownership of back-office execution.""*","5+ лет опыта в бухгалтерии и операциях, желательно стартап/студия; навыки бухгалтерского учета, payroll, AP/AR; опыт работы с QuickBooks, Bill.com, Justworks, Airtable, Excel; внимательность к деталям, умение работать автономно, управление множественными проектами; способность создавать порядок из неопределенности; коммуникация с руководством и внешними партнерами; бизнес-суждение и аналитика.",Точные финансовые отчеты; надежные операционные процессы; своевременные payroll и налоги; эффективная поддержка CFO; сформированные и систематизированные процессы для новых компаний; работающие внутренние системы и трекеры.,"NYC-based предпочтительно, гибрид возможен; CPA предпочтительно; умение работать в динамичной стартап-среде; высокая автономность."
+wellfound.com,"BizOps Lead, BD","Operations team at Brex
+
+Operations is the backbone of Brex’s mission to power businesses through our Intelligent Finance Platform. We own credit, fraud, money movement, and payments, protecting our customers and our company. From product operations that ensure flawless launches to scalable systems that drive innovation and precision, we operate at the intersection of product, design, engineering, and customer success. If you want to work at the heart of the business, Operations is where you belong.
+
+You’ll serve as the primary Business Operations partner to Brex’s Business Development (BD) organization, working closely with external partners and internal teams to ensure the success of strategic partnerships. This role is highly cross-functional and externally facing. You’ll bring structure to ambiguity, connect dots across teams, and translate partner opportunities into clear operating plans and measurable business outcomes.","Умение действовать в кросс-функциональной среде (Finance, Ops, GTM, Product/Engineering)
+
+Работа с амбигуитетными задачами, решение сложных проблем
+
+Опыт стратегического и операционного планирования
+
+Аналитические навыки, работа с данными, SQL
+
+Способность приводить инициативы к измеримым результатам","Выстроенные операционные процессы и планы для партнерств
+
+Метрики успеха, оценка и отслеживание результатов
+
+Реализованные инициативы и совместные запуски с партнерами","Работа в офисе Salt Lake City минимум 2–3 дня в неделю (гибрид)
+
+Взаимодействие с внешними партнерами и внутренними командами
+
+Высокий уровень самостоятельности, ориентация на результат и ownership
+
+Возможность работать с неопределенностью и быстро находить решения"
+wellfound.com,Operations Associate (Finance),"This role is for people who want to begin their career working at the intersection of revolutionizing healthcare and payments.
+
+You will work to build processes around collecting and paying invoices, designing internal and external reports, and ensuring that money is available to pay claims. You will talk to internal stakeholders to help design, debug, and refine product features. You will talk to partners to communicate and enforce processes. Your job will change completely every 3-6 months as we automate repetitive tasks and grow our business.","Построение финансовых и операционных процессов
+
+Аналитические навыки, работа с отчетами и данными (Excel или аналогичные инструменты)
+
+Взаимодействие с внутренними и внешними партнёрами
+
+Способность адаптироваться и работать с меняющимися процессами
+
+Этика, ответственность и ориентация на результат","Рабочие процессы для оплаты счетов и управления денежными потоками
+
+Внутренние и внешние отчеты
+
+Исправленные и оптимизированные продуктовые процессы","Работа в офисе 5 дней в неделю, Нью-Йорк (Flatiron)
+
+Открытость к entry-level, готовность быстро учиться
+
+Опыт работы в страховании/здравоохранении приветствуется, но не обязателен
+
+Высокая вовлеченность и готовность выполнять операционные задачи вместе с командой"
+wellfound.com,Executive Operations Lead – Foundational Teams,"Lead, mentor, and manage a team of 3–5 Executive Assistants. Provide operational and administrative support across People, Finance, Legal + Compliance, IT, and Office of the CEO. Organize calendars, meetings, communications, events, and maintain operational systems. Collaborate cross-functionally and act as a liaison for leadership teams.","Управление и наставничество команды
+
+Организация встреч, командных событий и процессов
+
+Координация работы руководителей и административных функций
+
+Ведение систем, трекинг проектов и инициатив
+
+Способность работать в динамичной среде и решать многозадачные задачи","Организованные календари, встречи и события
+
+Отслеживание ключевых проектов и инициатив
+
+Эффективная поддержка руководителей и Foundation команды","5+ лет административного опыта, 2+ года в управлении командой EA
+
+Работа из офисов в NYC или San Francisco (гибрид)
+
+Конфиденциальность, коммуникационные и организационные навыки
+
+Google Apps proficiency; опыт с управлением процессами/проектами приветствуется"
+www.freelancer.com,Book Sales Management Web Solution,"I need a web based solution of which I am selling books face to face. I track sales to each salesperson as the role pays on a per book sold. The sales day concludes with a tally up of what each sales person sold and a contractor invoice is created on behalf of the sales person for me to pay. Each book sold requires an accounting entry to Quick books. Each contractor invoice requires an accounting entry to quick books. When I pay the invoice, an accounting entry is generated to Quick Books. In another part of the business is pick and packing online sales. The person picking and packing is also a contractor. The person is accessing the shopify software which uses the Australia Post shipping software to generate labels. For each book picked and packed, a tally must be maintained for the person picking and packing as this person is paid on the day for their efforts. At the end of the day of picking and packing, a contractor invoice is created on behalf of the person who did the picking and packing. For both face to face sales and picking and packing an entry is made to the Inventory module to maintain an inventory tally. As books are receipted in, the count of stock on hand is increased. Adjustment entries to inventory will sometimes occur and require a positive or negative adjustment to the inventory count. The reason why for the adjustment must also be stated. The setting up of SquareSpace, Shopify with the Australia Post module and Quickbooks will be done by myself.","Навыки веб-разработки и работы с базами данных
+
+API интеграция (Shopify, QuickBooks, Australia Post)
+
+Учёт продаж, инвентаря и платежей
+
+Настройка интерфейса и логики веб-приложения",Веб-приложение для отслеживания продаж и учёта инвентаря с интеграцией платежей и внешних сервисов,"Настройка SquareSpace, Shopify и Australia Post модулей выполняется клиентом
+
+Необходимы навыки PHP, работы с базой данных, API интеграций, учёта инвентаря и платежей"
+www.freelancer.com,Market Research Data Entry,"I’m running a brand-awareness study and need a detail-oriented data specialist who can jump in at USD 8 per hour. The feedback is already coming in through online forms; your job is to capture every response quickly and accurately, then structure it so I can analyse trends across four key markets: Australia, Sweden, Mongolia and the Netherlands.
+
+Here’s what needs to happen:
+• Transfer each form submission into my master spreadsheet or Airtable, preserving original wording and timestamps.
+• Tag and separate three insights from every entry: customer demographics, opinions about products and suggestions for improvement.
+• Flag any incomplete or duplicate records for review.
+
+I’ll share clear field definitions and a sample sheet before we start, and I’m available for questions throughout. Accuracy and speed are equally important, so please outline your typical turnaround time per 100 records when you apply.","Точность и скорость ввода данных
+
+Умение структурировать и анализировать информацию
+
+Внимательность к деталям и контроль дубликатов",Структурированная таблица / база данных с проанализированными и проверенными данными по формам,"Работа удалённая
+
+Требуется внимательность и соблюдение инструкций по тегированию и анализу записей"
+www.freelancer.com,Concise Science Textbook Summaries,"I’m compiling study aids from several science textbooks and need each chapter distilled into crystal-clear take-aways. The job is straightforward: read the assigned chapters, extract the key concepts, and rewrite them as bite-sized phrases or short sentences that busy students can absorb at a glance.
+
+A few style notes to keep us on the same page:
+• Keep every item brief—one line when possible.
+• End full sentences with a period; leave concise fragments unpunctuated unless a semicolon is essential for clarity.
+• Avoid fluff; focus on arguments, formulas, and core definitions.
+
+I’ll provide scanned pages or e-book access along with a simple template. Return one document per chapter so I can drop the summaries straight into my revision sheets. Accuracy and readability trump everything else; if a concept feels ambiguous, flag it and we’ll clarify together.
+
+If you enjoy turning dense science material into quick, memorable nuggets, I’d love to see a sample of your past summary work and get started right away.","Точность передачи ключевых концепций
+
+Четкость и краткость формулировок
+
+Способность структурировать информацию в легко усвояемый формат",Один документ (Word / Google Docs) на каждую главу с краткими тезисами,"Возможна работа с предоставленными сканами или электронными версиями
+
+При обнаружении непонятных концепций нужно уточнять"
+www.freelancer.com,Image Data Verification and Correction,"I have 2000 images already linked to their six data fields inside the site’s single-window editor. Your job for the coming five days is straightforward but intensive: open each record, compare what you see on screen with the actual image, and fix anything that does not match—names, prices, descriptions, or any of the remaining fields.
+
+I will supply login credentials, brief field guidelines, and a short demo video before we start. You must be able to dedicate roughly eight hours per day so the full review is finished within the five-day window. Accuracy matters more than raw speed, but I expect a steady, focused pace.
+
+Acceptance criteria:
+• All 2000 records reviewed once.
+• Every mismatch corrected directly on the site.
+
+If you enjoy meticulous data work and can commit to the schedule, I’ll share access right away so you can begin.","Точность данных (имена, цены, описания и т.д.)
+
+Внимательность и аккуратность при работе с большим объёмом информации
+
+Способность поддерживать ровный темп работы",Все исправления вносятся непосредственно в интерфейс сайта,"Полная занятость ~8 часов в день на 5 дней
+
+Никаких поисков информации не требуется"
+www.freelancer.com,Data Annotation / AI Training project – Hebrew Technical Texts,"We are currently onboarding for a new long-term Data Annotation / AI Training project with a global client, expected to start in early February and scale over time.
+
+This work involves joining a dedicated client platform as a Subject Matter Expert (SME) and contributing to various AI data training and annotation tasks (not a single fixed assignment).
+
+Languages: Spanish, French, Italian, German, Portuguese Brazilian, Japanese, Korean, Chinese, Hindi, Hebrew, Arabic
+
+Project workflows:
+
+General Data Annotation (language-focused, no specific domain required)
+
+Safety Data Training (a plus; candidates with experience will be prioritized)
+
+Requirements:
+
+Native or near-native proficiency in the target language (CEFR C2 / ILR 5)
+
+Strong written English (CEFR C1+)
+
+Technical or domain background preferred
+
+Bachelor’s degree (or equivalent)
+
+Rates: €25-30/hour for Data Annotation / AI Training tasks","Владение языком
+
+Внимательность и аккуратность в аннотации данных
+
+Возможный опыт с AI или Safety Data","Работа через клиентскую платформу; возможно, короткая оценка/обучение перед стартом","Долгосрочный проект
+
+Работа полностью удалённая"
+www.freelancer.com,Real-Time Scraping & AI Agent,"I want a single, streamlined solution that continuously scrapes live data, feeds it straight into an AI agent, and immediately turns the results into usable insights and automated replies.
+
+Here’s the flow I’m aiming for: the scraper pulls fresh information from the sources I’ll share with you, filters and structures it on the fly, then hands it to the agent. The agent should run on-the-spot data analysis and generate context-aware responses without human intervention. Think Python with Scrapy or Selenium for the collection layer, fast in-memory handling (Redis, Kafka, or similar) to keep everything real-time, and an LLM framework such as LangChain or a custom GPT wrapper for the reasoning layer. If you have a better tech stack in mind, I’m open to it as long as it remains fast and easy to scale.
+
+Deliverables I need to sign off on:
+• A working scraper that operates in real time and can be pointed at additional sources with minimal code changes.
+• An AI agent that ingests the incoming stream, performs on-demand data analysis, and returns automated responses through a simple API endpoint.
+• Clear instructions (env vars, setup, run scripts) so I can launch the entire pipeline on my own server or cloud account.
+
+I’ll test the build by pointing it to live data, checking that latency stays low, and verifying that the agent’s outputs match the incoming information. Once those checks pass, we’re done.","Корректность сбора данных (scraping)
+
+Структурирование и фильтрация информации
+
+Точность анализа и выводов ИИ
+
+Работоспособность автоматизации","Рабочий скрипт/пайплайн для сбора данных
+
+Автоматизированный AI-агент
+
+Документация и инструкции по запуску","Требуются навыки программирования (Python, Scrapy, Selenium)
+
+Опыт с LLM/ИИ-агентами
+
+Реальное время работы системы"
+www.freelancer.com,Flexible Online Personal Assistant,"I’m looking for a dependable assistant I can reach online throughout the day for quick, varied tasks. Most assignments will be light-weight—think drafting or formatting a Word document, updating a basic Excel sheet, pulling a few facts from the web, or replying to an email on my behalf—so solid written and spoken English plus confidence with Microsoft Word, Excel, web research, and email tools is essential from day one.
+
+The workload will ebb and flow, and new duties may pop up as we work together. When that happens, I’ll walk you through the process; I just need someone who’s curious and willing to learn on the go. Fast communication and reliable internet are non-negotiable because I’ll often need a quick turnaround or clarification in real time.","Способность быстро искать и извлекать факты из интернета
+
+Навыки работы с Excel и базовыми документами
+
+Точность и аккуратность при выполнении небольших заданий
+
+Способность выполнять задания без постоянного контроля","Таблицы/списки с информацией
+
+Отредактированные документы
+
+Выполненные мелкие административные задачи","В основном административная поддержка
+
+Работа требует оперативного отклика и доступности
+
+Подходит как минимальный опыт ресёрча и фактчекинга"
+www.freelancer.com,Curated UK Billionaires List,"I'm seeking a comprehensive, curated, and verified list of all UK billionaires. This list should include:
+
+Direct email contact details where available
+
+Focus on private or discreet ultra-high-net-worth individuals
+
+Exclude globally recognized figures (e.g., Musk, Gates)
+
+Additionally, I want a broader list of low-profile billionaires across Europe and North America, ideally:
+
+Private business owners
+
+Industrialists
+
+Financiers
+
+Family-office principals
+
+Verification should be done through official company websites and professional networking sites.
+
+Ideal skills and experience:
+
+Strong research abilities
+
+Access to reliable databases
+
+Familiarity with professional networking platforms like LinkedIn
+
+Prior experience in data gathering for high-net-worth individuals","Корректность и полнота информации о миллиардерах
+
+Верификация через официальные источники
+
+Точность контактных данных
+
+Способность структурировать данные в удобный формат","Таблица / список с проверенной информацией
+
+Верифицированные контакты
+
+Структурированные категории (UK, Европа, Северная Америка)","Требуется опыт веб-ресёрча и работы с профессиональными сетями
+
+Аккуратность и внимательность при проверке данных
+
+Работа полностью удалённая"
+www.freelancer.com,Configurable AI Customer Care Bot,"I am building a fully-configurable AI agent for customer care. The core idea is a single bot that can 1) answer support tickets arriving via email, 2) handle live-chat conversations in real time, and 3) pull or push data by connecting to CRMs or any other external systems through their APIs.
+
+The bot must accept plain-language instructions so that non-technical staff can tweak tone, escalation rules, and knowledge sources without code changes. Under the hood I imagine an LLM-based architecture (GPT, Claude, or similar) orchestrated through a framework such as LangChain, Rasa, Botpress, or a custom Python/Node micro-service—whichever you believe fits best. Robust intent detection, conversation memory, and fallback to human agents are mandatory.
+
+I value experience in AI bot development above all, so please centre your proposal on that. Show me how you would:
+• design the conversation flow and knowledge retrieval layer
+• integrate with at least one popular CRM (HubSpot, Salesforce, Zendesk, etc.) via REST or GraphQL
+• expose configuration hooks so business users can add instructions or connect new data sources without redeploying the code
+
+Deliverables I expect:
+
+Running prototype (Docker or cloud-hosted) covering the three key channels
+
+Clean, well-documented code repository
+
+Short admin guide outlining how to add new integrations and adjust behaviour
+
+Send a detailed project proposal that outlines milestones, tech stack, and timelines, plus any similar bots you’ve shipped before. I’m ready to move quickly once I see a clear plan.","Корректность работы ИИ-бота в реальном времени
+
+Правильность обработки данных и интеграций с внешними системами
+
+Настройка логики взаимодействия и генерации ответов
+
+Чистота кода и документация","Рабочий прототип бота
+
+Документация и инструкции для администратора
+
+Интеграция с CRM и внешними источниками данных","Требуются навыки программирования и опыт разработки ИИ-агентов
+
+Работа более техническая, чем ручной ресёрч/фактчекинг
+
+Валидация данных и корректность работы ИИ — ключевая часть задачи"
+www.freelancer.com,Excel Product Data Specialist – Magento Import & Website Scripts,"We’re looking for a detail-oriented freelancer to help compile and structure product information from two websites into organised Excel scripts, and then produce a third Excel file formatted as a Magento import list (we will provide Magento guidelines + a step-by-step guide). This is a structured data task and accuracy matters.
+
+Scope of work:
+
+Product detail/information sources (two websites)
+
+Step-by-step guide for how we want everything captured
+
+Magento import formatting guidelines (template/rules)
+
+Final deliverables:
+
+Website 1 – Script list (Excel): Product list + required fields captured exactly as per our guide
+
+Website 2 – Script list (Excel): Same idea: structured product list + required fields
+
+Magento Import List (Excel): A new import sheet built from the above, formatted to Magento requirements
+
+Key requirements:
+
+Strong Excel skills (clean tables, consistent formatting, data validation awareness)
+
+Excellent attention to detail (spelling, consistency, missing fields flagged)
+
+Comfortable working from strict guidelines/templates
+
+Clear communication and ability to follow a process step-by-step
+
+Experience with e-commerce product uploads / Magento imports is a plus","Корректность и полнота данных
+
+Соответствие формата требованиям Magento
+
+Аккуратность, консистентность и внимательность к деталям","3 Excel-файла (Website 1, Website 2, Magento Import List)
+
+Все поля заполнены или отмечены как отсутствующие","Работа структурированная, ориентирована на точность
+
+Опыт с Excel и e-commerce платформами (Magento) приветствуется
+
+Основной акцент — корректность данных, меньше ресёрча или фактчекинга"
+www.freelancer.com,PDF to Google Sheets Data Entry,"The PDF Data Entry to Google Sheets project focuses on extracting data from PDF files and accurately entering it into Google Sheets for easy access, analysis, and sharing.
+
+Project covers:
+
+Reading and understanding PDF files (scanned or digital)
+
+Extracting required data fields
+
+Entering and organizing data into Google Sheets
+
+Formatting data for easy analysis
+
+Performing data validation and quality checks
+
+Methodology:
+
+Requirement Analysis – Identify the type of data required
+
+PDF Review – Analyze structure of PDFs (tables, text, scanned images)
+
+Data Extraction – Manually or using OCR tools
+
+Data Entry – Enter data into predefined columns in Google Sheets
+
+Data Verification – Cross-check with original PDFs
+
+Final Review and Submission – Ensure formatting, completeness, correctness","Точность извлечённых данных
+
+Соответствие структуры таблицы требованиям
+
+Аккуратность и согласованность данных
+
+Качество проверки и минимизация ошибок","Google Sheets с полностью заполненными и структурированными данными
+
+Проверка всех полей и форматов","Работа может включать OCR для сканированных PDF
+
+Важна внимательность к деталям и проверка точности
+
+Ручной ресёрч и валидация информации"
+www.freelancer.com,Scrape Joskin Dealer Contacts,"I need help with scrping contacts from the dealer page of Joskin's website because accessing all contacts at once is challenging.
+
+Scope of work:
+
+Extract all contact details from the dealer page at Joskin's website.
+
+Ensure a method to systematically gather information from multiple dealer listings.
+
+Provide the extracted data in a structured format.
+
+References:
+
+Joskin Dealer Page: [login to view URL]","Полнота и точность собранных контактных данных
+
+Структурирование данных в удобный формат
+
+Способность систематически собирать данные с нескольких страниц",Excel или другой структурированный файл со всеми контактами,"Навыки веб-скрапинга (Python, BeautifulSoup)
+
+Опыт работы с большими объемами данных приветствуется
+
+Работа частично техническая, частично ресёрч и проверка данных"
+www.freelancer.com,Cutting Sheet Spreadsheet Setup,"I need a clean, reliable spreadsheet that can accept mixed data and turn it into a ready-to-use cutting sheet. Every row will hold an Item description, Quantity and the relevant Dimensions; those three columns are mandatory and must stay locked in place even if I later add extra fields.
+
+The file should:
+
+Handle both numbers and text without breaking existing formulas
+
+Make it easy for me to paste or import new lines of raw data
+
+Display totals or any simple summaries you feel improve day-to-day use
+
+Please build it in Excel or Google Sheets—whichever you are fastest with—and keep the layout straightforward so a colleague with basic spreadsheet skills can maintain it. Once finished, send me the working file plus a brief note explaining any formulas or data-validation rules you added.","Корректность работы таблицы с разными типами данных
+
+Правильность формул и сумм
+
+Удобство и стабильность для пользователя","Excel или Google Sheets файл
+
+Инструкция по использованным формулам и правилам валидации","Основной акцент на организацию и корректность данных
+
+Ресёрч и фактчекинг отсутствуют
+
+Подходит как пример задачи по структурированию данных"
+www.freelancer.com,New Product Design – Industry Experts Survey,"I have a set of engaging questions designed and sent out to industry experts. The goal is to gather valuable feedback on my new product.
+
+Key Areas for Feedback:
+
+Features and functionality
+
+User experience
+
+Pricing and value proposition
+
+Ideal Skills and Experience:
+
+Experience in Survey Monkey or similar
+
+Ability to engage industry experts
+
+Strong communication skills
+
+Familiarity with product feedback processes","Качество и полнота собранной информации от экспертов
+
+Анализ ответов и подготовка структурированных выводов
+
+Способность организовать данные для дальнейшей работы","Таблица с результатами опроса
+
+Структурированные выводы по ключевым областям","Работа фокусируется на сборе мнений и данных от экспертов
+
+Фактчекинг ограничен проверкой логики и консистентности ответов
+
+Подходит как пример задачи по ресёрчу и анализу данных"
+www.freelancer.com,Printed Document Transcription & Admin,"I need reliable help turning a stack of printed documents into clean, digital text so I can search, file, and summarise everything quickly.
+
+Job requirements:
+
+Type each page verbatim into an editable format (Word or Google Docs)
+
+Apply consistent headings and spacing
+
+Flag any illegible sections
+
+Add a short paragraph summary at the end of each file to capture key points
+
+Accuracy matters more than speed. Workflow: roughly 20–25 pages per batch. Brief style guide, sample pages, and cloud folder for uploads will be provided.","Точность транскрибирования текста
+
+Консистентность форматирования
+
+Правильность и полнота резюме ключевых пунктов","Word или Google Docs файл с транскрибированным текстом
+
+Краткие резюме в конце каждого документа","Внимательность к деталям и аккуратность
+
+Работа ручная, без программирования
+
+Подходит как задача по верификации и структурированию информации"
+www.freelancer.com,Enterprise Lead Generator – High-Volume Email Clients,"Way2Mail is looking for freelance lead generators who can connect them with businesses that send 25 million or more emails per month and need a managed bulk email service.
+
+Responsibilities:
+
+Identify and approach qualified high-volume email senders
+
+Introduce Way2Mail to decision-makers
+
+Facilitate the initial connection
+
+Requirements for valid lead:
+
+Company sends 25M+ emails per month
+
+Active requirement for bulk email provider
+
+Introduce to decision-maker or influencer
+
+Client agrees to direct sales discussion","Качество поиска компаний, соответствующих критериям
+
+Способность подтвердить актуальность потребности
+
+Точность и достоверность информации о клиентах","Список проверенных, квалифицированных компаний с контактами решения о покупке","Опыт в B2B генерации лидов и работе с высокообъёмными клиентами
+
+Стратегия массового скрапинга или догадок недопустима
+
+Оплата только за конвертированные лиды
+
+Подходит как пример задачи по ресёрчу и проверке информации, но основной акцент на продажи"
+linkedin.com,"QA (Contract, Remote)","Innovation is a core value of INFUSE. We are bringing together people, who can look into the future to better understand how technology will shape businesses, people, who create and navigate projects with great potential impact.
+
+We are looking for Quality Assurance specialists to ensure that the final product of the software development lifecycle meets the defined scope and overall expectations.
+
+Key Responsibilities:
+
+Automates validation across UI, APIs, dashboards
+Maintains reusable test systems, flakes analytics
+Development and maintenance of a suite of e2e/UI tests in Playwright (TS), covering critical user scenarios.
+Experience with n8n:
+Experience building and maintaining workflows for QA/integrations: HTTP Request, Webhook/Trigger nodes, Function/Code.
+Use of AI in work:
+Practical use of LLM tools (e.g., ChatGPT, GitHub Copilot/Codeium) to optimize the execution of testing tasks.
+Performing manual testing of features (planning, test design, regression, exploratory).
+Integration and optimization of test runs in CI (parallelization, stabilization, flakiness metrics).
+Setting up reporting and observability for automated tests (traces, video, flake analytics).
+Collaboration with engineering and product: requirements clarification, help reproducing defects, and improving testability.
+Maintaining the quality of test data and environments.
+
+Requirements:
+
+3–5 years in QA, including 1.5+ years in automation using JavaScript/Playwright
+Strong Playwright:
+Test Runner, fixtures, projects, parallelization, and sharding.
+Auto-wait/locators, stable selectors, working with flakes (timeouts, retries, expect.poll).
+BrowserContext/Page, environment isolation, test data management.
+Tracing, video/screenshots, network mocking (route), APIRequestContext.
+Page Object/Screenplay patterns, project structure, reusability.
+AI & No-Code Integration:
+Building test workflows in n8n, Zapier, Gumloop
+Use of no-code tools as part of the automated test infrastructure
+AI-Enhanced Testing:
+Practical use of LLMs (e.g., ChatGPT, Copilot)
+Explore AI QA tools (Testim, Diffblue, CodiumAI, Mabl)
+JavaScript/TypeScript at advanced mid-level:
+Async/await, promises, modules, TS typing, interfaces, generics.
+NPM/Yarn, Node.js scripts, ESLint/Prettier configuration.
+PI testing: REST, Postman/Swagger.
+Browser DevTools: network, storage, cookies, CORS, headers, status codes.
+Databases: solid SQL, basic work with test data.
+CI/CD and VCS:
+Git (branching, PR, code review).
+Integration of automated tests into CI (GitHub Actions/Jenkins), artifacts, and reports.
+Running tests in containers/headless, dependency management, and caching.
+Manual testing:
+Requirements analysis.
+Creation of all types of test documentation
+Test design techniques
+Types of testing
+Processes: experience in Scrum/Kanban, working with Jira/Confluence.
+English: reading documentation and written communication (Intermediate+).
+Soft skills: autonomy, systems thinking, ability to argue, accuracy in documentation, readiness to mentor and review automated tests.
+
+We offer:
+
+Opportunity to work on great innovative projects;
+Professional development;
+Competitive compensation in USD;
+Professional, friendly, fast-growing team;
+Reduced Fridays during summer.
+
+Work schedule - Monday to Friday from 12:00 PM till 8:30 PM EEST.","Умение работать с AI-инструментами (ChatGPT, Copilot) для QA
+
+Валидация данных и функционала через автоматические и ручные тесты
+
+Качество тестовой документации и аналитическая проработка тестовых сценариев
+
+Навыки интеграции и анализа рабочих процессов (no-code, CI/CD)","Автоматизированные и ручные тестовые отчёты
+
+Рабочие тестовые сценарии и документация
+
+Визуальные отчёты по результатам тестирования","Опыт работы с LLM-инструментами в QA
+
+Знание Playwright, JavaScript/TypeScript, n8n/Zapier/Gumloop
+
+Опыт в CI/CD и интеграции автоматизации
+
+Английский Intermediate+
+
+Гибкость в адаптации к инновационным проектам"
+linkedin.com,1004 | Data Entry (No experience. Training Provided),"Формулировка задания (копипаст)
+Intetics Inc., a global technology company providing custom software application development, distributed professional teams, software product quality assessment, and «all-things-digital» solutions, is looking for an Incident Editorial Specialist to join our dynamic team.
+
+Join oureditorial team and work on real-time traffic incident editing for a global mapping platform.
+
+No prior experience required — we provide full Training. It's a great way to start your career in IT and gain experience on international projects.
+
+This is a part-time, full-time, remote role. You'll work with English-language data, applying clear rules.
+
+Requirements
+
+B1+ level English proficiency
+High attention to detail, especially under time pressure
+Confident working with multiple tabs/windows, fast typing
+Punctual, focused, and reliable — essential for work
+With ability to work fixed shift
+
+A laptop and two monitors are provided by Intetics for work at the position.
+
+You should have a generator and/or inverter + rechargeable battery, as well as stable internet connection. (important, this must be)
+
+Key Responsibilities
+
+Monitor, collect, verify, and update live incident data in assigned regions
+Use multiple real-time sources
+Validate and cross-check information to ensure reliability
+Update incidents as conditions change (e.g., lanes reopened, cleared)
+Record key details such as cause, effect, location, and direction
+Clear incidents once resolved and confirmed by reliable sources
+Communicate with team members and shift supervisors to clarify data or report issues
+Training Provided
+
+Benefits
+
+Paid vacation and official holidays in line with company policy
+A stable position for the long term
+Long-term employment. (6 months+)
+
+Compensation is $2.30/hour for the trial period (3 months), then $3.20/hour.","Внимательность и точность при работе с реальными данными
+
+Умение кросс-проверять источники информации
+
+Скорость обработки информации и соблюдение правил",Обновлённые и проверенные данные о дорожных инцидентах в реальном времени,"Работа ночная/сменная, частичная или полная занятость
+
+Требуется стабильное интернет-соединение и техника (2 монитора, генератор/инвертор)
+
+Предоставляется обучение
+
+Подходит как базовый опыт для фактчекинга, но без работы с AI"
+linkedin.com,"1004 | Content Research Specialist (Entry Level, Training Provided)","Intetics Inc., a global technology company providing custom software application development, distributed professional teams, software product quality assessment, and «all-things-digital» solutions, is looking for an Incident Editorial Specialist to join our dynamic team.
+
+Join oureditorial team in Lviv and Kyiv and work on real-time traffic incident editing for a global mapping platform.
+
+No prior experience required — we provide full training. It's a great way to start your career in IT and gain experience on international projects.
+
+This is a part-time, remote role. You'll work with English-language data, applying clear rules.
+
+Requirements
+
+University degree or students in their final year (with ability to work fixed shift (12:00-17:00))
+Strong Upper-Intermediate English or higher
+Strong attention to detail and accuracy in data entry
+Comfortable working in a real-time, data-driven environment
+Familiarity with mapping tools or transportation/traffic data is a bonus
+
+Benefits
+
+Paid vacation and official holidays in line with company policy","Точность и внимательность при работе с данными
+
+Умение работать в реальном времени с информацией
+
+Способность применять инструкции и правила для проверки и обновления данных",Проверенные и обновлённые данные для глобальной платформы картографии,"Частичная удалённая занятость
+
+Обучение предоставляется
+
+Опыт работы с картографией или транспортными данными будет плюсом
+
+Подходит как стартовая позиция для входа в ресёрч и фактчекинг, потенциально с применением ИИ в будущем"
+linkedin.com,"1005 | Content Research Specialist (Entry Level, Training Provided)","Intetics Inc., a global technology company providing custom software application development, distributed professional teams, software product quality assessment, and «all-things-digital» solutions, is looking for an Incident Editorial Specialist to join our dynamic team.
+
+Join oureditorial team in Lviv and Kyiv and work on real-time traffic incident editing for a global mapping platform.
+
+No prior experience required — we provide full training. It's a great way to start your career in IT and gain experience on international projects.
+
+This is a part-time, remote role. You'll work with English-language data, applying clear rules.
+
+Requirements
+
+University degree or students in their final year (with ability to work fixed shift (9:00-13:00))
+Strong Upper-Intermediate English or higher
+Strong attention to detail and accuracy in data entry
+Comfortable working in a real-time, data-driven environment
+Familiarity with mapping tools or transportation/traffic data is a bonus
+
+Benefits
+
+Paid vacation and official holidays in line with company policy","Точность и внимательность при работе с данными
+
+Умение работать в реальном времени с информацией
+
+Способность применять инструкции и правила для проверки и обновления данных",Проверенные и обновлённые данные для глобальной платформы картографии,"Частичная удалённая занятость
+
+Обучение предоставляется
+
+Опыт работы с картографией или транспортными данными будет плюсом
+
+Начальная позиция для входа в ресёрч и фактчекинг, с потенциалом работы с ИИ в будущем"
+linkedin.com,1003 | Junior Content Editor (No Experience Needed),"Intetics Inc., a global technology company providing custom software application development, distributed professional teams, software product quality assessment, and «all-things-digital» solutions, is looking for an Incident Editorial Specialist to join our dynamic team.
+
+Join oureditorial team and work on real-time traffic incident editing for a global mapping platform.
+
+No prior experience required — we provide full training. It's a great way to start your career in IT and gain experience on international projects.
+
+This is a part-time, remote role. You'll work with English-language data, applying clear rules.
+
+Requirements
+
+University degree or students in their final year (with ability to work fixed shift)
+Strong Intermediate English or higher
+Strong attention to detail and accuracy in data entry
+Comfortable working in a real-time, data-driven environment
+Familiarity with mapping tools or transportation/traffic data is a bonus
+
+Benefits
+
+Paid vacation and official holidays in line with company policy","Внимательность и точность при работе с данными
+
+Способность работать с реальным потоком информации в реальном времени
+
+Следование правилам и инструкциям при обработке данных",Проверенные и обновлённые данные для глобальной платформы картографии,"Частичная удалённая занятость
+
+Обучение предоставляется
+
+Опыт работы с картографией или транспортными данными будет плюсом
+
+Начальная позиция для входа в ресёрч и фактчекинг с потенциалом дальнейшей работы с ИИ"
+linkedin.com,Market Researcher,"About ELVTR:
+
+ELVTR is redefining online education by offering live, cohort-based courses led by top executives from global brands like Nike, Google, Netflix, and Meta. Our mission: to make elite career education accessible and transformational.
+
+Since launching in 2019, we've grown into a global team of 140+ innovators, serving 10,000+ students worldwide. Every course is built to create real, measurable outcomes — and we're just getting started.
+
+Position Overview
+
+ELVTR is seeking a detail-driven, intellectually curious Market Researcher to combine rigorous academic research, AI-powered analysis, and market insights to identify emerging opportunities in the education and career-development space.
+
+You'll play a key role in shaping new products by analyzing market gaps, forecasting demand, and translating complex data into clear, actionable recommendations.
+
+This is a full-time, remote role for candidates based in Ukraine.
+
+This role is for you if you're:
+
+Passionate about research, data, and understanding how people learn and evolve in their careers
+Skilled at synthesizing academic, market, and AI-generated insights into practical strategy
+Proactive, analytical, and excited about influencing product decisions with strong evidence
+Comfortable working independently in a remote, fast-paced environment
+Curious about AI advancements, education trends, and market behavior
+
+Responsibilities:
+
+New Product & Course Validation: Conduct market gap analyses, evaluate industry demand, and assess the viability of potential new courses
+AI-Driven Research: Use advanced AI tools and prompting techniques to gather insights, map trends, and support product discovery
+Predictive Analytics: Analyze behavioral and market data to forecast trends, learner demand, and product performance
+Audience & Competitor Analysis: Create detailed audience segments using AI, and perform comprehensive competitive landscape assessments
+Insight Communication: Translate complex findings into clear insights, product briefs, and recommendations for internal teams
+
+Requirements
+
+3-5 years of applied research experience. Ideal candidates are current PhD candidates or recent PhD graduates in a relevant field
+Professional background in roles such as PhD researcher in Educational Technology, Market Research Analyst, or Insights Manager with an academic or AI focus. Experience in leading universities (UCT, Wits, UP, Stellenbosch) or research institutes (CAIR, Wits MIND)
+Background in EdTech, data-driven companies, market research firms, or innovation hubs is a plus
+Strong proficiency with AI tools and methods for research and analysis. Demonstrated expertise in market research, data interpretation, and insight generation
+Ability to synthesize data into strategic, actionable recommendations
+
+Nice to Have:
+
+Advanced AI knowledge and experience using cutting-edge tools for research, prediction, or modeling.
+
+Benefits
+
+What We Offer:
+
+Competitive salary with performance-based bonuses
+Generous vacation, mental health support, and wellness benefits
+Full access to ELVTR courses for personal development
+A collaborative, mission-driven team culture focused on impact and innovation
+
+Why Join ELVTR:
+
+At ELVTR, your research will directly shape the future of education. You won't just study trends — you'll help define them. Join a global team where your insights influence decisions, guide product strategy, and ultimately help learners transform their careers.
+
+Join Us:
+
+Ready to help shape the future of ELVTR's course portfolio? Apply now and become an essential part of our research and product development team.
+
+ELVTR is committed to providing equal opportunities and fostering a diverse, inclusive environment for all.","Качество академического и рыночного ресёрча
+
+Владение инструментами AI для анализа данных
+
+Способность выявлять тренды и делать прогнозы
+
+Синтез и трансляция сложных данных в конкретные рекомендации","Исследовательские отчёты, аналитические обзоры, продуктовые рекомендации, сегментация аудитории, прогнозные модели","Опыт работы в EdTech, аналитике, исследовательских институтах или инновационных хабах
+
+Владение инструментами AI и методами анализа
+
+Удалённая работа, полный рабочий день
+
+Акцент на аналитическую и исследовательскую самостоятельность"
+linkedin.com,Researcher (Recruiting),"We are looking for highly responsible and motivated person, with desire to work and develop in recruiting, goal-oriented and fast learning for the position of Researcher. This is a newly created role due to team expansion. As the company is scaling rapidly, there is a need for additional support to keep up with hiring demand and ensure consistent pipeline development.
+
+Daily scope of work:
+
+Active search for qualified candidates, according to vacancies requirements, using following channels: LinkedIn, professional community, forums, internal database, social networks, job boards etc.
+
+CV screening, selection, adding to SmartRecruiters and keep updates in the system till the end of the hiring process;
+
+Initial contact with potential «cold» candidates;
+
+Conduct of various market analysis, data research, compliance of appropriate reports, presentations;
+
+Maintain and increase internal databases, related reports;
+
+Job description congregation and quality check in accordance with corporate norms and templates;
+
+Perform other duties as may be required consistent with the purpose of this role. ","Системность поиска и анализа информации, внимательность к деталям, умение работать с базами данных, качество подготовленных отчетов и презентаций, способность сопоставлять и проверять данные.","Отчеты, презентации, базы данных кандидатов, проверки соответствия вакансий корпоративным нормам.",HR Research: сбор и верификация информации преимущественно для рекрутинговых целей; опыт работы с инструментами поиска кандидатов; знание английского на уровне Upper-Intermediate; опыт международного найма.
+linkedin.com,Evaluators for AI training (English language),"We are seeking a meticulous and detail-oriented Evaluator to join our team focused on training one AI agent. In this role, you will be reviewing and evaluating replies of the AI agent (the training is provided).
+
+The end goal is to prevent AI agent from sharing any harmful, offensive, dangerous or toxic content to the end users and make it safer.
+
+Full online training is provided.
+
+The role is fully remote with the possibility of having a flexible schedule.
+
+We are open to both full-time and part-time candidates.
+
+Requirements:
+
+at least B2+ level of English (needed mainly for reading and a bit for writing, no significant speaking is planned)
+
+attention to detail
+
+time-management skills
+
+proactive approach
+
+curious mind
+
+Responsibilities:
+
+evaluate replies of the AI agent according to the provided guidelines
+
+recognize and evaluate differences between two possible responses to a request
+
+compare the responses overall by determining which response is better in general, by how much, and then giving each response an absolute overall rating
+
+We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.","Качество и корректность ответов ИИ, соответствие инструкциям, способность различать и оценивать альтернативные ответы, внимание к деталям, аналитическая точность.","Оценочные рейтинги ответов ИИ, сравнительный анализ альтернативных ответов, структурированные отчеты по качеству ответов.","Опыт работы не обязателен, предоставляется полное обучение; английский B2+; частичная или полная занятость; работа полностью удаленная; проверка направлена на безопасность и корректность AI-контента."
+nodesk.co,Trust and Safety Data Analyst Intern,"VRChat is hiring a remote Trust and Safety Data Analyst Intern. This is an internship position that can be done remotely anywhere in the United States.
+
+VRChat - Create, explore, and socialize in virtual reality.","Сбор, обработка и анализ данных для выявления нарушений, оценка рисков, мониторинг поведения пользователей, обеспечение безопасности и соответствия нормам.","Отчёты и визуализации данных в Power BI/Tableau, анализ данных с использованием Python/SQL, рекомендации по улучшению Trust & Safety практик.","Удалённая стажировка в США; знание Power BI, Python, SQL, Tableau; способность работать с большими данными; внимание к деталям; позиция для начинающих (Intern)."
+nodesk.co,AI & Automation Analyst,"Fleetio is hiring a remote AI & Automation Analyst. This is a full-time position that can be done remotely anywhere in the United States.
+
+Fleetio - Modern fleet management software.","Анализ и оптимизация процессов с использованием AI и автоматизации; работа с данными и системами для улучшения точности, эффективности и надёжности операций.",Отчёты и аналитические выводы по работе AI/автоматизированных систем; рекомендации по улучшению процессов; внедрение и проверка автоматизации.,Удалённая работа из США; полная занятость; опыт работы с AI и инструментами автоматизации будет преимуществом; внимание к точности данных и процессов.
+nodesk.co,"Senior Data Scientist, Learner Experience","Khan Academy is hiring a remote Senior Data Scientist, Learner Experience. This is a full-time position that can be done remotely anywhere in Canada or the United States.","Исследовательские навыки, работа с данными, валидация данных, применение методов анализа и ML/ИИ для улучшения опыта пользователей, точность выводов и рекомендаций на основе данных.","Аналитические отчёты, модели и визуализации данных, рекомендации по улучшению learner experience, проверенные гипотезы, подтверждённые данными.","Опыт работы с большими данными и системами аналитики, владение инструментами анализа и ML, удалённая работа, ориентация на обучение и пользовательский опыт."
+https://euremotejobs.com/,AI Trainer – Computer Scientist (EST),"Completing AI training tasks such as analyzing, editing, and writing computer science–related content
+Judging the performance of AI on programming, algorithms, data structures, and systems prompts
+Improving cutting-edge AI models using your understanding of software engineering and computational thinking","Качество анализа, правки и написания контента для AI; способность оценивать производительность AI по задачам в области программирования и алгоритмов; способность улучшать модели AI на основе собственных знаний и логики","Онлайн-задания (часовые или короче), оценка AI-моделей через редактирование и ранжирование ответов, задания выполняются через платформу Prolific","Требуется образование в области Computer Science или смежных дисциплин; сильное понимание программирования, алгоритмов и систем; внимательность к деталям; стабильное интернет-соединение и компьютер; участие через платформу Prolific; самозанятость, необходимость самостоятельно декларировать доход"
+https://euremotejobs.com/,ML Engineer (Digital Sales),"Develop, train, and deploy ML and AI models with a strong focus on NLP and language understanding;
+Write production-grade Python code and deploy AI systems to production;
+Build, iterate, and optimize models using PyTorch and related frameworks;
+Productionize models in AWS, including GPU-accelerated workloads;
+Implement intelligent guardrails to protect users, products, and customers;
+Collaborate closely with data scientists, ML engineers, product teams, and stakeholders;
+Explore and apply advanced techniques such as reinforcement learning and LLM fine-tuning;
+Define and track meaningful performance metrics for AI-powered features;
+Maintain documentation and actively share knowledge;
+Respond to ML system alerts during working hours;","Разработка, обучение и внедрение ML/AI моделей; качество NLP и LLM моделей; корректность работы AI-систем; способность проектировать и применять защитные механизмы; умение оптимизировать производительность моделей и отслеживать метрики","Продакшн-система с развернутыми ML/AI моделями, документация, метрики производительности, отчеты по корректности и безопасности моделей","Опыт 3+ лет в ML/DS, внедрение моделей в продакшн; Python, PyTorch/TensorFlow; NLP, embeddings, LLM, RAG; контейнеризация (Docker, GPU); знание FastAPI/Django; английский B2+; удаленная или гибридная работа; участие в командной коллаборации и документации моделей"
+https://euremotejobs.com/,Head of Machine Learning,"You’ll own:
+
+Long-term ML strategy, including training foundational models from scratch
+
+Team leadership – scaling our exceptional team while maintaining culture and excellence
+
+Technical excellence – code review, performance optimisation, and troubleshooting complex training issues
+
+Breakthrough innovation – driving next-generation capabilities that redefine industry standards
+
+Research excellence – balancing cutting-edge research with rapid product impact
+
+Cross-functional partnership – serving as the primary bridge between ML and Product/Sales/Engineering teams
+
+Talent attraction – building the industry’s most compelling CV team
+
+Key opportunities to drive impact:
+
+Advanced research-to-production pipeline for faster innovation cycles
+
+Establish visionary technical direction for our ambitious growth phase
+
+Create space for calculated risk-taking alongside rapid shipping excellence
+
+Build comprehensive evaluation frameworks that set new industry standards","Способность разрабатывать и внедрять стратегию ML и обучение фундаментальных моделей
+
+Лидерские навыки и масштабирование ML-команды
+
+Качество кода и оптимизация производительности моделей
+
+Эффективность исследовательских инициатив и их интеграция в продукт
+
+Создание и применение оценочных фреймворков для AI","Фундаментальные модели, развернутые в продуктивной среде
+
+Рабочие исследовательские процессы с интеграцией в продукт
+
+Отчеты и метрики производительности моделей
+
+Оценочные фреймворки для контроля качества AI","5+ лет управления ML/AI командами с стратегическим влиянием
+
+Опыт в Computer Vision, Diffusion/GenAI, обучение моделей с миллиардами параметров
+
+Навыки найма, менторства и масштабирования команды (8+ человек)
+
+Техническая глубина для менторства и ревью кода
+
+Опыт кросс-функционального взаимодействия с продуктом, продажами и инженерией
+
+Английский уровень: B2+
+
+Удаленная работа с возможностью релокации и визовой поддержки"
+https://euremotejobs.com/,Polish Language Specialist – Freelance AI Trainer Project,"Are you a Polish language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, keep pace with cutting‑edge research, and streamline communication for Polish speakers everywhere. That training data begins with you—we need your expertise to help power the next generation of AI.
+
+We’re looking for Polish language specialists who live and breathe Polish phonetics, morphology, syntax, semantics, pragmatics, and sociolinguistics. You’ll challenge advanced language models on topics like noun declension, verb conjugation, sentence structure, word order, aspect, tense, and case systems—documenting every failure mode so we can harden model reasoning.
+
+On a typical day, you will converse with the model on language scenarios, verify factual accuracy and logical soundness, capture reproducible error traces, and suggest improvements to our prompt engineering and evaluation metrics.
+
+A master’s or PhD in Polish language, linguistics, or a closely related field is ideal; peer‑reviewed publications, teaching experience, or hands‑on linguistic analysis projects signal fit. Clear, metacognitive communication—“showing your work”—is essential.
+
+Ready to turn your Polish language expertise into the knowledge base for tomorrow’s AI? Apply today and start teaching the model that will teach the world.
+
+We offer a pay range of $8-to- $65 per hour, with the exact rate determined after evaluating your experience, expertise, and geographic location. Final offer amounts may vary from the pay range listed above. As a contractor you’ll supply a secure computer and high-speed internet; company-sponsored benefits such as health insurance and PTO do not apply.","Знание польской фонетики, морфологии, синтаксиса, семантики, прагматики и социолингвистики
+
+Способность выявлять ошибки модели и проверять фактическую точность и логическую корректность
+
+Навыки документирования ошибок и предложений по улучшению модели","Отчёты об ошибках модели и рекомендации по улучшению
+
+Ведение воспроизводимых тестов и сценариев взаимодействия с AI","Мастер или PhD по польскому языку, лингвистике или смежной области
+
+Опыт публикаций, преподавания или лингвистического анализа
+
+Умение ясно и метакогнитивно объяснять свои шаги
+
+Удалённая работа, контракт, ставка $8–$65/час"
+https://euremotejobs.com/,Master – LaTeX Specialist (Fluent in German) – AI Trainer,"Are you a LaTeX expert fluent in German eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class education, enhance academic publishing, and streamline document preparation for researchers and professionals everywhere. That training data begins with you—we need your expertise to help power the next generation of AI.
+
+We’re looking for LaTeX specialists who live and breathe document typesetting, mathematical formatting, bibliographic management, package customization, template development, and cross-referencing techniques. You’ll challenge advanced language models on topics like complex equation formatting, multi-language document support, Beamer presentations, TikZ graphics, package troubleshooting, and collaborative editing workflows—documenting every failure mode so we can harden model reasoning.
+
+On a typical day, you will converse with the model on document preparation scenarios and theoretical LaTeX questions, verify formatting accuracy and logical consistency, capture reproducible error traces, and suggest improvements to our prompt engineering and evaluation metrics.
+
+A bachelor’s or master’s degree in Computer Science, Mathematics, Physics, or a closely related field is ideal; professional experience in academic publishing, technical writing, or scientific communication signals fit. Clear, metacognitive communication—“showing your work”—is essential. Fluency in German is required.
+
+Ready to turn your LaTeX expertise into the knowledge base for tomorrow’s AI? Apply today and start teaching the model that will teach the world.
+
+We offer a pay range of $8‑to‑$65 per hour, with the exact rate determined after evaluating your experience, expertise, and geographic location. Final offer amounts may vary from the pay range listed above. As a contractor you’ll supply a secure computer and high-speed internet; company-sponsored benefits such as health insurance and PTO do not apply.","Владение LaTeX: типографика, математическое форматирование, управление библиографией, настройка пакетов, шаблоны, кросс-ссылки
+
+Проверка точности форматирования и логической согласованности
+
+Выявление ошибок модели и предложение улучшений","Отчёты об ошибках модели и рекомендации по улучшению
+
+Воспроизводимые сценарии работы с LaTeX и документами","Бакалавр или магистр в области компьютерных наук, математики, физики или смежной области
+
+Опыт в академической публикации, техническом письме или научной коммуникации
+
+Умение метакогнитивно объяснять свои шаги
+
+Свободное владение немецким языком
+
+Удалённая работа, контракт, ставка $8–$65/час"
